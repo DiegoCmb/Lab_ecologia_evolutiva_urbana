@@ -54,3 +54,9 @@ y publicarse automáticamente en Netlify cada vez que se hace un cambio.
 2. `git add . && git commit -m "descripción del cambio"` y `git push`.
 3. Netlify detecta el push y publica la nueva versión en ~1 minuto.
    Cada rama o pull request obtiene además una vista previa propia.
+
+## Regla de contenido
+
+Todo el texto del sitio es de Diego o de cada integrante del laboratorio, copiado tal cual
+(ver `docs/contenido-original/`). No se agregan frases, lemas ni descripciones que ellos no hayan escrito.
+Si falta un texto, se deja marcado como pendiente.
