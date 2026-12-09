@@ -147,6 +147,14 @@ footer{background:var(--tinta);color:var(--concreto);padding:72px 0 36px}
 #lab .sec-head h2{position:sticky;top:110px}
 .prosa p{font-size:16.5px;max-width:38em;margin-bottom:1em}
 .prosa .lead2{font-family:var(--serif);font-size:24px;line-height:1.35;font-weight:350}
+.eesu{display:flex;justify-content:space-between;align-items:center;gap:32px;margin-top:40px;padding:26px 28px;background:var(--cal);flex-wrap:wrap}
+.eesu p{max-width:52em;margin-top:6px}
+.pend{font-style:italic;opacity:.55!important}
+.team{grid-template-columns:repeat(3,1fr)!important;gap:40px 32px!important}
+.person .ph{aspect-ratio:1/1!important;max-width:220px}
+.person p{font-size:14px;margin-top:10px}
+.pubs li{grid-template-columns:110px 1fr!important}
+.pubs .ref{font-size:15px;line-height:1.55}
 /* NOTA DE PROPUESTA */
 .nota{position:fixed;right:18px;bottom:18px;z-index:200;background:var(--cal);border:1px solid var(--concreto-2);padding:16px 18px;width:270px;font-size:12px;box-shadow:0 12px 40px rgba(0,0,0,.12)}
 .nota b{display:block;font-family:var(--serif);font-size:16px;font-weight:500;margin-bottom:8px}
@@ -176,9 +184,9 @@ footer{background:var(--tinta);color:var(--concreto);padding:72px 0 36px}
       <span>Laboratorio de<b>Ecología Evolutiva Urbana</b></span>
     </a>
     <ul>
-      <li><a href="#lab">El laboratorio</a></li>
-      <li><a href="#investigacion">Investigación</a></li>
-      <li><a href="#equipo">Equipo</a></li>
+      <li><a href="#lab">Sobre el Lab</a></li>
+      <li><a href="#investigacion">Proyectos</a></li>
+      <li><a href="#equipo">Miembros</a></li>
       <li><a href="#publicaciones">Publicaciones</a></li>
       <li><a href="#arte">Arte</a></li>
     </ul>
@@ -189,23 +197,16 @@ footer{background:var(--tinta);color:var(--concreto);padding:72px 0 36px}
 <section class="hero">
   <div class="wrap hero-grid">
     <div>
-      <p class="label" style="color:var(--hoja);margin-bottom:26px">UNAM · Instituto de Ecología · Unidad Mérida</p>
-      <h1>La vida <em>se abre paso</em> entre el concreto.</h1>
-      <p class="lead">Estudiamos cómo la urbanización moldea la ecología y la evolución de las plantas que crecen en las banquetas de las ciudades tropicales de la península de Yucatán.</p>
+      <p class="label" style="color:var(--hoja);margin-bottom:26px">Instituto de Ecología, Unidad Mérida. UNAM</p>
+      <h1>Laboratorio de Ecología <em>Evolutiva Urbana</em></h1>
+      <p class="lead">En el laboratorio estudiamos cómo el surgimiento del ecosistema urbano altera los procesos y patrones ecológicos y evolutivos de los organismos que habitan nuestras ciudades.</p>
       <div class="btns">
-        <a class="btn solid" href="#investigacion">Conoce la investigación →</a>
-        <a class="btn" href="#contacto">Haz tu tesis con nosotros</a>
+        <a class="btn solid" href="#investigacion">Proyectos →</a>
       </div>
     </div>
     <div class="specimen corners">
-      <div class="photo"><img src="https://laboratory-website-336e54.netlify.app/.netlify/images?url=%2Fimg%2F3ea251_6620a86288d84672af50675cbecaa0f8~mv2.jpeg&w=1200&fm=webp" alt="Ruellia nudiflora creciendo en una banqueta"></div>
-      <div class="tag">
-        <span class="label" style="color:var(--hoja)">Ficha de campo · 01</span>
-        <span class="sp">Ruellia nudiflora</span>
-        <hr>
-        Banqueta, centro de Mérida<br>21.0° N · 89.6° O
-      </div>
-      <div class="temp"><b>55°</b><span>en la<br>banqueta</span></div>
+      <div class="photo"><img src="https://static.wixstatic.com/media/3ea251_6620a86288d84672af50675cbecaa0f8~mv2.jpeg" alt="Ruellia nudiflora creciendo en una banqueta"></div>
+      <div class="tag"><span class="sp">Ruellia nudiflora</span></div>
     </div>
   </div>
   <!-- divisor tipo grieta -->
@@ -227,28 +228,29 @@ footer{background:var(--tinta);color:var(--concreto);padding:72px 0 36px}
     <div class="pilares">
       <div class="pilar">
         <span class="icon"><img src="../../sitio/assets/logos/iconos/03_icono_ruderales.svg" alt=""></span>
-        <h3>Ecología <em>en</em> la ciudad</h3>
-        <p>Investigación básica sobre las plantas banqueteras: rasgos, reproducción y adaptación al estrés urbano.</p>
-        <span class="label">Ciencia básica</span>
+        <h3>Ecología Evolutiva <em>EN</em> la Ciudad</h3>
+        <p>El motor principal del laboratorio es ciencia básica y está enfocado a evaluar las respuestas ecologicas y evolutivas a la urbanización en plantas de banquetas. Para esto buscamos generar un repertorio de sistemas de estudios que permitan responder preguntas interesantes de ecología evolutiva pero ganando ventajas metodológicas del fuerte contraste ambiental que hay entre el ambiente urbano y los ambientes rurales o naturales.</p>
       </div>
       <div class="pilar">
         <span class="icon"><img src="../../sitio/assets/logos/iconos/01_icono_multiespecifico.svg" alt=""></span>
-        <h3>Ecología <em>de</em> la ciudad</h3>
-        <p>Datos sobre cómo funciona el ecosistema urbano completo, de los suelos a los polinizadores.</p>
-        <span class="label">Datos urbanos</span>
+        <h3>Ecología <em>DE</em> la Ciudad</h3>
+        <p>En general el aporte del laboratorio al este paradigma viene de datos generados inspirados por preguntas realizadas a nivel de Ecología Evolutiva EN la Ciudad. Por ejemplo la caracterización de patrones de Calor seco en ambientes urbanos que son responsables de cambios en la respuesta funcional de R. nudiflora (Flores-Reyes et al 2025)</p>
       </div>
       <div class="pilar">
         <span class="icon"><img src="../../sitio/assets/logos/iconos/02_icono_azotea_verde.svg" alt=""></span>
-        <h3>Ecología <em>para</em> la ciudad</h3>
-        <p>Soluciones basadas en la naturaleza: azoteas verdes mínimas, arbolado urbano y 44 estaciones meteorológicas.</p>
-        <span class="label">Soluciones</span>
+        <h3>Ecología <em>PARA</em> la Ciudad</h3>
+        <p>Gran parte de los aportes a este paradigma viene de trabajar a nivel "EN la Ciudad" que nos ponen en contacto con el ambiente urbano. Ahi surgen preguntas e ideas que conectan con este paradigma, por ejemplo el proyecto de Azoteas Verdes Mínimas, o el impulso de fundar la Delegación Yucatán de la Asociación Mexicana de Arboricultura (AMA), o la próxima instalación de 44 estaciones meterológicas en Mérida.</p>
       </div>
-      <div class="pilar">
+      <div class="pilar" id="arte">
         <span class="icon"><img src="../../sitio/assets/logos/iconos/05_icono_flor_minimalista.svg" alt=""></span>
-        <h3>Ciencia <em>y</em> arte</h3>
-        <p>Nativas de la Calle y Grieta fértil: proyectos visuales para mirar de nuevo la flora de la banqueta.</p>
-        <span class="label">Divulgación</span>
+        <h3>Arte</h3>
+        <p>Creemos que una visión estética es fundamental para impulsar que más ecólogos volteen a ver el ecosistema urbano y a interesarse por el. Lograr cambios estéticos en la forma en la que apreciamos nuestro entorno puede ser transformador. Para ello creamos proyectos de servicio social de arte visual y nos acercamos a proyectos como Nativas de la Calle y Grieta fertil</p>
       </div>
+    </div>
+    <div class="eesu">
+      <div><span class="label" style="color:var(--hoja)">Impulso de la Ecología y Evolución en Sistemas Urbanos (EESU)</span>
+      <p>En 2023 se creo la sección temática de Ecología y Evolución en Sistemas Urbanos (EESU) de la Sociedad Científica Mexicana de Ecología de la cual soy coordinador.</p></div>
+      <a class="btn" href="https://www.eesu.mx/">Ir a la EESU →</a>
     </div>
   </div>
 </section>
@@ -256,47 +258,54 @@ footer{background:var(--tinta);color:var(--concreto);padding:72px 0 36px}
 <section class="section inv" id="investigacion">
   <div class="wrap">
     <div class="sec-head">
-      <h2>Preguntas que nacen <em>a pie de calle.</em></h2>
-      <p>Cada línea de investigación tiene su propio pictograma, derivado del logo del laboratorio, para que el sitio entero hable el mismo idioma visual.</p>
+      <h2><em>Proyectos</em></h2>
+      <p></p>
     </div>
     <div class="inv-grid">
       <a class="card" href="#">
-        <div class="ph"><img src="https://laboratory-website-336e54.netlify.app/.netlify/images?url=%2Fimg%2F3ea251_0f583d212f8843fc9cdda853567be4c7~mv2.jpg&w=900&fm=webp" alt=""><span class="badge"><img src="../../sitio/assets/logos/iconos/05_icono_flor_minimalista.svg" alt=""></span></div>
-        <div class="bd"><span class="label">Reproducción</span><h3>Evolución del sistema reproductivo</h3><p>Evolución paralela de un sistema de apareamiento mixto en distintas ciudades tropicales.</p></div>
+        <div class="ph"><img src="https://static.wixstatic.com/media/3ea251_0f583d212f8843fc9cdda853567be4c7~mv2.jpg" alt=""><span class="badge"><img src="../../sitio/assets/logos/iconos/05_icono_flor_minimalista.svg" alt=""></span></div>
+        <div class="bd"><span class="label">Proyecto</span><h3>Evolución de Sistema reproductivo</h3><p class="pend">Descripción pendiente: en Wix este proyecto aún no tiene texto.</p></div>
       </a>
       <a class="card" href="#">
-        <div class="ph"><img src="https://laboratory-website-336e54.netlify.app/.netlify/images?url=%2Fimg%2F3ea251_b431053a760e4b71a167be0fb5e82aca~mv2.jpg&w=900&fm=webp" alt=""><span class="badge"><img src="../../sitio/assets/logos/iconos/03_icono_ruderales.svg" alt=""></span></div>
-        <div class="bd"><span class="label">Comunidades</span><h3>Convergencias en las plantas banqueteras</h3><p>Rasgos de respuesta al estrés que se repiten en la comunidad de plantas de banqueta.</p></div>
+        <div class="ph"><img src="https://static.wixstatic.com/media/3ea251_b431053a760e4b71a167be0fb5e82aca~mv2.jpg" alt=""><span class="badge"><img src="../../sitio/assets/logos/iconos/03_icono_ruderales.svg" alt=""></span></div>
+        <div class="bd"><span class="label">Proyecto</span><h3>Convergencias adaptativas en la comunidad de planas banqueteras</h3><p class="pend">Descripción pendiente: en Wix este proyecto aún no tiene texto.</p></div>
       </a>
       <a class="card" href="#">
-        <div class="ph"><img src="https://laboratory-website-336e54.netlify.app/.netlify/images?url=%2Fimg%2F3ea251_8440a564065c42ed8cfcb11e8fcb395c~mv2.jpg&w=900&fm=webp" alt=""><span class="badge"><img src="../../sitio/assets/logos/iconos/04_icono_raices_nodulos.svg" alt=""></span></div>
-        <div class="bd"><span class="label">Interacciones</span><h3>Alianzas micorrícicas bajo el suelo</h3><p>Cómo el enriquecimiento de fósforo en suelos urbanos cambia la relación con los hongos.</p></div>
+        <div class="ph"><img src="https://static.wixstatic.com/media/3ea251_1726e9451d0d41628dfd9c786e4ab655~mv2.jpeg" alt=""><span class="badge"><img src="../../sitio/assets/logos/iconos/04_icono_raices_nodulos.svg" alt=""></span></div>
+        <div class="bd"><span class="label">Proyecto</span><h3>Ecología evolutiva de la interacción micorrícica arbuscular</h3><p class="pend">Descripción pendiente: en Wix este proyecto aún no tiene texto.</p></div>
+      </a>
+      <a class="card" href="#">
+        <div class="ph"><img src="https://static.wixstatic.com/media/3ea251_8440a564065c42ed8cfcb11e8fcb395c~mv2.jpg" alt=""><span class="badge"><img src="../../sitio/assets/logos/iconos/07_icono_adn_hojas.svg" alt=""></span></div>
+        <div class="bd"><span class="label">Proyecto</span><h3>Genómica Urbana</h3><p class="pend">Descripción pendiente: en Wix este proyecto aún no tiene texto.</p></div>
+      </a>
+      <a class="card" href="#">
+        <div class="ph"><img src="https://static.wixstatic.com/media/3ea251_e9a0b734c5ca45b4aa91b06aa67e0c8c~mv2.jpeg" alt=""><span class="badge"><img src="../../sitio/assets/logos/iconos/05_icono_flor_minimalista.svg" alt=""></span></div>
+        <div class="bd"><span class="label">Proyecto</span><h3>Arte</h3><p class="pend">Descripción pendiente: en Wix este proyecto aún no tiene texto.</p></div>
+      </a>
+      <a class="card" href="#">
+        <div class="ph"><img src="https://static.wixstatic.com/media/3ea251_ffc0504e64d043f2963c52472faef9ee~mv2.jpeg" alt=""><span class="badge"><img src="../../sitio/assets/logos/iconos/02_icono_azotea_verde.svg" alt=""></span></div>
+        <div class="bd"><span class="label">Proyecto</span><h3>Estrategias de Ecología PARA la Ciudad</h3><p class="pend">Descripción pendiente: en Wix este proyecto aún no tiene texto.</p></div>
       </a>
     </div>
-  </div>
-</section>
-
-<section class="section" style="padding-bottom:0">
-  <div class="wrap datos">
-    <div class="dato"><b>55<sup>°C</sup></b><span>temperatura que alcanza la superficie de una banqueta en Yucatán</span></div>
-    <div class="dato"><b>44</b><span>estaciones meteorológicas planeadas en Mérida</span></div>
-    <div class="dato"><b>9</b><span>personas en el equipo, de servicio social a doctorado</span></div>
-    <div class="dato"><b>1</b><span>genoma <em>de novo</em> de <em>Ruellia nudiflora</em> en desarrollo</span></div>
   </div>
 </section>
 
 <section class="section" id="equipo">
   <div class="wrap">
     <div class="sec-head">
-      <h2>Las personas <em>detrás de la lupa.</em></h2>
-      <p>Estudiantes de licenciatura, maestría y doctorado trabajando en campo, laboratorio y bioinformática.</p>
+      <h2><em>Miembros</em></h2>
+      <p></p>
     </div>
     <div class="team">
-      <a class="person" href="#"><div class="ph"><img src="https://laboratory-website-336e54.netlify.app/.netlify/images?url=%2Fimg%2F3ea251_1a044e1dcf764f2291ea66a1b592fedd~mv2.png&w=500&fm=webp" alt=""></div><h4>Dr. Diego Carmona</h4><span>Responsable del laboratorio</span></a>
-      <a class="person" href="#"><div class="ph"><img src="https://laboratory-website-336e54.netlify.app/.netlify/images?url=%2Fimg%2F3ea251_c69abc83334445cda7fc265a234b8fb5~mv2.jpg&w=500&fm=webp" alt=""></div><h4>M. en C. Diego Méndez</h4><span>Asistente de campo</span></a>
-      <a class="person" href="#"><div class="ph"><img src="https://laboratory-website-336e54.netlify.app/.netlify/images?url=%2Fimg%2F3ea251_dd352a3a074d44d5bd57ead9c8814530~mv2.png&w=500&fm=webp" alt=""></div><h4>M. en C. María Elena García</h4><span>Doctorado · micorrizas</span></a>
-      <a class="person" href="#"><div class="ph"><img src="https://laboratory-website-336e54.netlify.app/.netlify/images?url=%2Fimg%2F3ea251_61de4d15010c401186c242fda4de4cd0~mv2.png&w=500&fm=webp" alt=""></div><h4>M. en C. Lorena Flores</h4><span>Doctorado · rasgos al estrés</span></a>
-      <a class="person" href="#"><div class="ph"><img src="https://laboratory-website-336e54.netlify.app/.netlify/images?url=%2Fimg%2F3ea251_157dabaa5be443ad9b10e39aaccc4fbe~mv2.jpeg&w=500&fm=webp" alt=""></div><h4>Ana Cristina Castillo</h4><span>Maestría · genómica</span></a>
+      <div class="person"><div class="ph"><img src="https://static.wixstatic.com/media/3ea251_1a044e1dcf764f2291ea66a1b592fedd~mv2.png" alt="Dr. Diego Carmona"></div><h4>Dr. Diego Carmona</h4><span>Investigador Asociado "C" de Tiempo Completo (SNI I )</span><p>Soy un ecólogo evolutivo mexicano, doctorado en el Instituto de Ecología de la UNAM. Actualmente trabajo en el Departamento de Ecología Tropical de la Universidad Autónoma de Yucatán y estoy afiliado a The Institute for Regional Conservation.</p></div>
+      <div class="person"><div class="ph"><img src="https://static.wixstatic.com/media/3ea251_c69abc83334445cda7fc265a234b8fb5~mv2.jpg" alt="M. en C. Diego Méndez"></div><h4>M. en C. Diego Méndez</h4><span>Asistente de Campo</span><p>Soy ecólogo evolutivo; investigo cómo el ambiente urbano moldea las interacciones bióticas, desde micorrizas hasta la polinización y sistemas reproductivos en plantas. Mi interés central es entender cómo la urbanización altera las trayectorias coevolutivas de las interacciones ecológicas. Aspiro a integrar herramientas genéticas en el futuro para expandir mis estudios. Como asistente de investigación, participo en el diseño, colecta y análisis de datos de campo y experimentales.</p></div>
+      <div class="person"><div class="ph"><img src="https://static.wixstatic.com/media/3ea251_dd352a3a074d44d5bd57ead9c8814530~mv2.png" alt="M. en C. María Elena García Torres"></div><h4>M. en C. María Elena García Torres</h4><span>Estudiante Doctorado</span><p>Con un interés central en las interacciones ecológicas, mi investigación explora cómo los contrastes ambientales generados por la urbanización influyen en rasgos de respuesta que median las interacciones micorrícicas arbusculares y sus implicaciones para la dinámica ecológica de sistemas urbanos tropicales.</p></div>
+      <div class="person"><div class="ph"><img src="https://static.wixstatic.com/media/3ea251_61de4d15010c401186c242fda4de4cd0~mv2.png" alt="M. en C. Lorena Flores Reyes"></div><h4>M. en C. Lorena Flores Reyes</h4><span>Estudiante Doctorado</span><p>Soy una bióloga interesada en saber cómo los ambientes antropogénicos influyen en la evolución de las plantas. En mi investigación doctoral estudié la variación de rasgos funcionales en poblaciones urbanas y rurales de plantas, explorando cómo factores ambientales dan forma a estrategias de tolerancia al estrés abiotico. Mi trabajo incluyó información de campo y experimentos de jardín común para entender cómo las plantas responden a la urbanización. De forma más amplia, me interesan los mecanismos ecológicos y evolutivos que impulsan la adaptación en ambientes cambiantes.</p></div>
+      <div class="person"><div class="ph"><img src="https://static.wixstatic.com/media/3ea251_157dabaa5be443ad9b10e39aaccc4fbe~mv2.jpeg" alt="Ana Cristina Castillo Sánchez"></div><h4>Ana Cristina Castillo Sánchez</h4><span>Estudiante de Maestría</span><p>Mi área de interés es la bioinformática. En el laboratorio trabajo en la generación del primer genoma de novo de Ruellia nudiflora, incluyendo su anotación estructural, funcional y Gene Ontology, para apoyar futuros estudios poblacionales comparativos.</p></div>
+      <div class="person"><div class="ph"><img src="https://static.wixstatic.com/media/3ea251_94610128656046208fdf39c1b770fcdb~mv2.jpg" alt="Cristian Cardeña Benítez"></div><h4>Cristian Cardeña Benítez</h4><span>Estudiante de Licenciatura</span><p>¿Afectan la orientación de las aceras y la urbanización el éxito de Ruellia nudiflora? Mi proyecto adapta el "Efecto Ladera" al entorno urbano e integra el gradiente Urbano-Rural para evaluar cómo la orientación y la urbanización determinan la supervivencia de esta planta.</p></div>
+      <div class="person"><div class="ph"><img src="https://static.wixstatic.com/media/3ea251_57d4bd0f80274bcd8c16326696821faf~mv2.jpg" alt="Lesly Matú Pech"></div><h4>Lesly Matú Pech</h4><span>Estudiante de Licenciatura</span><p>Analizo cómo la radiación solar en ambientes urbanos y rurales influye en atributos foliares de Ruellia nudiflora. Evalúo variaciones en tricomas, área foliar y producción de hojas para comprender las respuestas adaptativas al estrés por radiación solar en un gradiente urbano, y el efecto de la orientación de las banquetas en las que crece esta hierba</p></div>
+      <div class="person"><div class="ph"><img src="https://static.wixstatic.com/media/3ea251_25890cc79cf8405c9dca15b82f94e478~mv2.jpeg" alt="Lic. Jesús Noh Dzul"></div><h4>Lic. Jesús Noh Dzul</h4><span>Estudiante de Licenciatura</span><p>En las ciudades, el peso de semillas es un factor importante para la supervivencia y el establecimiento de las plántulas ante las condiciones ambientales extremas. Mi objetivo es evaluar como la urbanización influye divergencias genéticas en la asignación de recursos a la semilla en R. nudiflora en torno a 5 ciudad de la península.</p></div>
+      <div class="person"><div class="ph"><img src="https://static.wixstatic.com/media/2284a2_5ce308f3e29247669e96e980b19ad9d5~mv2.jpg" alt="Ricardo Galván López"></div><h4>Ricardo Galván López</h4><span>Servicio social</span><p>Soy estudiante de octavo semestre de biología en la UADY. Me interesa la ecología y la evolución de vertebrados en entornos urbanos. Actualmente estoy realizando mi servicio en el laboratorio, donde apoyo en la medición de hojas y la captura de datos.</p></div>
     </div>
   </div>
 </section>
@@ -304,26 +313,28 @@ footer{background:var(--tinta);color:var(--concreto);padding:72px 0 36px}
 <section class="section" id="publicaciones" style="padding-top:20px">
   <div class="wrap">
     <div class="sec-head">
-      <h2>Publicaciones <em>recientes.</em></h2>
-      <p>Cada referencia enlaza al artículo. La lista completa vivirá en un archivo de datos fácil de actualizar.</p>
+      <h2>Publicaciones <em>recientes</em></h2>
+      <p></p>
     </div>
     <ul class="pubs">
-      <li><span class="yr">En prensa</span><div><span class="t">Evolución paralela de un sistema reproductivo mixto en ciudades tropicales</span><span class="a">Méndez et al.</span></div><span class="j">Biotropica</span><span class="ar">↗</span></li>
-      <li><span class="yr">2025</span><div><span class="t">Urbanización y rasgos de respuesta al estrés en una hierba exótica</span><span class="a">Flores-Reyes et al.</span></div><span class="j">Urban Ecosystems</span><span class="ar">↗</span></li>
-      <li><span class="yr">2025</span><div><span class="t">Urban biological evolution in tropical cities</span><span class="a">Carmona et al.</span></div><span class="j">Ecology of Tropical Cities · Springer</span><span class="ar">↗</span></li>
-      <li><span class="yr">2024</span><div><span class="t">Enriquecimiento de fósforo en suelos urbanos y asociaciones micorrícicas</span><span class="a">Méndez et al.</span></div><span class="j">Plant Biology</span><span class="ar">↗</span></li>
+      <li><span class="yr">En prensa</span><p class="ref">in press. Méndez, D. S., Sosenski, Parra-Tabla, V., Ramos-Zapata, J., Carmona, D. Urbanization favors parallel evolution of a mixed reproductive system in a herb across tropical cities. <i>Biotropica</i> Special Issue : Urban Ecosystems, Ecology, and Evolution in the Tropics.</p></li>
+      <li><span class="yr">2025</span><p class="ref">Flores-Reyes, L., Ramos-Zapata, J., Berkum, P. M. V., Corona-Núñez, R. O., Estrada-Medina, H., Chávez-Pesqueira, M., &amp; Carmona, D. (2025). Urbanization shifts stress-response traits in an alien herb across five tropical cities. <i>Urban Ecosystems</i>, 28(3), 103.</p></li>
+      <li><span class="yr">2025</span><p class="ref">Carmona, D., Chávez-Pesqueira, M., Angulo, D. F., Angeoletto, F., Abdala-Roberts, L., Moreira, X., ... &amp; Parra-Tabla, V. (2025). Urban biological evolution in tropical cities. In <i>Ecology of Tropical Cities, Volume I: Natural and Social Sciences Applied to the Conservation of Urban Biodiversity</i> (pp. 187-214). Cham: Springer Nature Switzerland.</p></li>
+      <li><span class="yr">2025</span><p class="ref">Angeoletto, F., Sanz, J. P. R., Goddard, M. A., Loverde-Oliveira, S., Tryjanowski, P., Sinani, T. R. F., ... Carmona, D., ... &amp; Locke, D. H. (2025). Urban Biodiversity Hotspots: Harnessing the Conservation Potential of Yards in Brazilian Tropical Cities. In <i>Ecology of Tropical Cities, Volume II: Biodiversity, People &amp; Places</i> (pp. 135-151). Cham: Springer Nature Switzerland.</p></li>
+      <li><span class="yr">2024</span><p class="ref">Méndez, D. S., Ramos‐Zapata, J., Estrada‐Medina, H., &amp; Carmona, D. (2024). Making partners in the city: impact of urban soil P enrichment on the partnership between an invasive herb and arbuscular mycorrhizal fungi in a tropical city. <i>Plant Biology</i>, 26(1), 51-62.</p></li>
+      <li><span class="yr">2022</span><p class="ref">Santangelo, J. S., Ness, R. W., Cohan, B., Fitzpatrick, C. R., Innes, S. G., Koch, S., ... &amp; Lampei, C. (2022). Global urban environmental change drives adaptation in white clover. <i>Science</i>, 375(6586), 1275-1281.</p></li>
     </ul>
   </div>
 </section>
 
 <section id="arte">
   <div class="split">
-    <div class="ph"><img src="https://laboratory-website-336e54.netlify.app/.netlify/images?url=%2Fimg%2F3ea251_e9a0b734c5ca45b4aa91b06aa67e0c8c~mv2.jpeg&w=1200&fm=webp" alt=""></div>
+    <div class="ph"><img src="https://static.wixstatic.com/media/3ea251_e9a0b734c5ca45b4aa91b06aa67e0c8c~mv2.jpeg" alt=""></div>
     <div class="tx" id="contacto">
-      <span class="label" style="color:var(--hoja)">Únete · Colabora</span>
-      <h2>¿Te interesa la naturaleza <em>de tu ciudad?</em></h2>
-      <p>Buscamos estudiantes de tesis, servicio social y colaboraciones en ecología urbana, genómica y soluciones basadas en la naturaleza.</p>
-      <div class="btns"><a class="btn solid" href="#">Escríbenos →</a><a class="btn" href="#">Ver proyectos de arte</a></div>
+      <h2>Contáctanos</h2>
+      <p>Email<br><b style="font-weight:500">diego.carmona [at] iecologia [dot] unam [dot] mx</b></p>
+      <p>Dirección<br>Instituto de Ecología, Unidad Mérida, UNAM. Tablaje Catastral N° 6998, Carretera Mérida–Tetiz Km 4.5, Municipio de Ucú, Yucatán, México, C.P. 97357</p>
+      <div class="btns"><a class="btn solid" href="#">Enviar mensaje</a></div>
     </div>
   </div>
 </section>
@@ -333,18 +344,18 @@ footer{background:var(--tinta);color:var(--concreto);padding:72px 0 36px}
     <div class="foot">
       <div>
         <img src="../../sitio/assets/logos/iconos/08_icono_original_brote.svg" alt="">
-        <p class="big">Ecología y evolución<br><em>desde los trópicos.</em></p>
+        <p class="big">Laboratorio de Ecología<br><em>Evolutiva Urbana</em></p>
       </div>
       <div><h5>Sitio</h5><ul><li><a href="#">El laboratorio</a></li><li><a href="#">Investigación</a></li><li><a href="#">Equipo</a></li><li><a href="#">Publicaciones</a></li><li><a href="#">Noticias</a></li></ul></div>
       <div><h5>Comunidad</h5><ul><li><a href="https://www.eesu.mx/">EESU</a></li><li><a href="https://www.ama-yucatan.mx/">AMA Yucatán</a></li><li><a href="https://arboles-y-plantas-de-uso-urbano-yuc.netlify.app/">Catálogo de plantas</a></li><li><a href="https://www.regionalconservation.org/">IRC</a></li></ul></div>
       <div><h5>Dónde estamos</h5><ul style="line-height:1.6"><li>Instituto de Ecología, UNAM<br>Unidad Mérida</li><li style="margin-top:8px">Carretera Mérida–Tetiz km 4.5<br>Ucú, Yucatán, C.P. 97357</li></ul></div>
     </div>
     <div class="inst">
-      <span class="label" style="color:var(--ocre)">Con el respaldo de</span>
+      
       <img src="../../sitio/assets/logos/institucionales/unam.png" alt="Universidad Nacional Autónoma de México (UNAM)">
       <img src="../../sitio/assets/logos/institucionales/instituto-ecologia.png" alt="Instituto de Ecología, UNAM">
     </div>
-    <div class="legal"><span>© 2026 Laboratorio de Ecología Evolutiva Urbana</span><span>Hecho con plantas de banqueta 🌱</span></div>
+    <div class="legal"><span>© 2026 Laboratorio de Ecología Evolutiva Urbana</span><span>Instituto de Ecología, Unidad Mérida. UNAM</span></div>
   </div>
 </footer>
 
