@@ -52,3 +52,5 @@ En las ciudades, el peso de semillas es un factor importante para la supervivenc
 
 ## Ricardo Galván López · Servicio social
 Soy estudiante de octavo semestre de biología en la UADY. Me interesa la ecología y la evolución de vertebrados en entornos urbanos. Actualmente estoy realizando mi servicio en el laboratorio, donde apoyo en la medición de hojas y la captura de datos.
+
+<!-- Nota: URL actual del Catálogo digital: https://plantasurbanasyucatan.org/ (antes arboles-y-plantas-de-uso-urbano-yuc.netlify.app) -->
