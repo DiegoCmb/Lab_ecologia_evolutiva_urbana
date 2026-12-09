@@ -155,6 +155,17 @@ footer{background:var(--tinta);color:var(--concreto);padding:72px 0 36px}
 .person p{font-size:14px;margin-top:10px}
 .pubs li{grid-template-columns:110px 1fr!important}
 .pubs .ref{font-size:15px;line-height:1.55}
+.pi{display:grid;grid-template-columns:300px 1fr;gap:56px;padding:40px 0 64px;margin-bottom:56px;border-bottom:1px solid var(--concreto-2);align-items:start}
+.pi-ph{position:sticky;top:110px;aspect-ratio:3/4;overflow:hidden;border-radius:999px 999px 4px 4px;background:var(--concreto-2)}
+.pi-ph img{width:100%;height:100%;object-fit:cover}
+.pi h3{font-family:var(--serif);font-weight:400;font-size:36px;line-height:1.1;margin-bottom:12px}
+.pi-tx>p{max-width:40em;margin-bottom:1em;font-size:16px}
+.pi-meta{font-size:14px!important;color:var(--hoja);margin-bottom:24px!important}
+.pi-roles{list-style:none;margin:28px 0;border-top:1.5px solid var(--tinta)}
+.pi-roles li{padding:14px 0;border-bottom:1px solid var(--concreto-2);font-size:15px}
+.pi-ads h4{font-size:11px;letter-spacing:.18em;text-transform:uppercase;font-weight:500;margin-bottom:10px}
+.pi-ads p{font-size:14px;margin-bottom:10px}
+@media(max-width:900px){.pi{grid-template-columns:1fr}.pi-ph{position:static;max-width:260px}}
 /* NOTA DE PROPUESTA */
 .nota{position:fixed;right:18px;bottom:18px;z-index:200;background:var(--cal);border:1px solid var(--concreto-2);padding:16px 18px;width:270px;font-size:12px;box-shadow:0 12px 40px rgba(0,0,0,.12)}
 .nota b{display:block;font-family:var(--serif);font-size:16px;font-weight:500;margin-bottom:8px}
@@ -296,8 +307,30 @@ footer{background:var(--tinta);color:var(--concreto);padding:72px 0 36px}
       <h2><em>Miembros</em></h2>
       <p></p>
     </div>
+    <article class="pi">
+      <div class="pi-ph"><img src="https://static.wixstatic.com/media/3ea251_1a044e1dcf764f2291ea66a1b592fedd~mv2.png" alt="Dr. Diego Carmona"></div>
+      <div class="pi-tx">
+        <h3>Dr. Diego Carmona</h3>
+        <p class="pi-meta">Investigador Asociado "C" de Tiempo Completo<br>(SNI I )<br>ORCID: <a href="https://orcid.org/0000-0002-4289-8125">0000-0002-4289-8125</a><br>Email: diego.carmona [at] iecologia [dot] unam [dot] mx</p>
+        <p>Soy un ecólogo evolutivo mexicano, doctorado en el Instituto de Ecología de la UNAM. Actualmente trabajo en el Departamento de Ecología Tropical de la Universidad Autónoma de Yucatán y estoy afiliado a The Institute for Regional Conservation.</p>
+        <p>Me interesa estudiar la evolución de las interacciones bióticas en general, aunque he trabajado principalmente en la evolución de defensas en plantas. Actualmente, estoy enfocado en entender la evolución de atributos funcionales en respuesta al estrés biótico y abiótico en contextos urbanos, con el objetivo de generar una visión más integrada sobre el papel de las interacciones bióticas en la colonización de los ecosistemas urbanos.</p>
+        <p>Integro aproximaciones de ecología tradicional, genética cuantitativa, metaanálisis y genómica. Mi trabajo se centra en la ecología evolutiva urbana de plantas que habitan las banquetas de ciudades en la Península de Yucatán, donde las superficies pueden alcanzar hasta 55 °C. En este contexto, utilizo múltiples ciudades para evaluar la consistencia de los patrones ecológicos y evolutivos, particularmente en Ruellia nudiflora.</p>
+        <p>Actualmente desarrollo un proyecto en el que, a partir de la caracterización de comunidades de plantas de banquetas, busco evaluar las convergencias funcionales que permiten a estas hierbas colonizar este ambiente altamente urbanizado.</p>
+        <p>Estoy profundamente interesado en impulsar la ecología y la evolución en el Sur Global y en desarrollar soluciones basadas en la naturaleza que sean accesibles en contextos de alta inequidad social y ambiental. Actualmente coordino la Sección Temática de “Ecología y Evolución en Sistemas Urbanos” de la Sociedad Científica Mexicana de Ecología y busco fortalecer redes latinoamericanas en este campo.</p>
+        <ul class="pi-roles">
+          <li>Primer autor y responsable técnico del <a href="https://arboles-y-plantas-de-uso-urbano-yuc.netlify.app/">Catálogo digital Árboles y otras plantas para uso urbano en la península de Yucatán</a></li>
+          <li>Coordinador de la Sección Temática: Ecología y Evolución en Sistemas Urbanos (EESU) de la Sociedad Científica Mexicana de Ecología (SCME)</li>
+          <li>Socio Fundador y Tesorero de la Asociación Mexicana de Arboricultura - Delegación Yucatán (AMA-delegación Yucatán)</li>
+        </ul>
+        <div class="pi-ads">
+          <h4>Adscripciones:</h4>
+          <p>- Instituto de Ecología, Unidad Mérida, UNAM.<br>Dirección: Tablaje Catastral N° 6998, Carretera Mérida–Tetiz Km 4.5, Municipio de Ucú, Yucatán, México, C.P. 97357</p>
+          <p>- Asociado a The Institute for Regional Conservation (IRC).<br>Dirección Delray Beach, FL 33483, U.S.A.</p>
+        </div>
+      </div>
+    </article>
     <div class="team">
-      <div class="person"><div class="ph"><img src="https://static.wixstatic.com/media/3ea251_1a044e1dcf764f2291ea66a1b592fedd~mv2.png" alt="Dr. Diego Carmona"></div><h4>Dr. Diego Carmona</h4><span>Investigador Asociado "C" de Tiempo Completo (SNI I )</span><p>Soy un ecólogo evolutivo mexicano, doctorado en el Instituto de Ecología de la UNAM. Actualmente trabajo en el Departamento de Ecología Tropical de la Universidad Autónoma de Yucatán y estoy afiliado a The Institute for Regional Conservation.</p></div>
+      
       <div class="person"><div class="ph"><img src="https://static.wixstatic.com/media/3ea251_c69abc83334445cda7fc265a234b8fb5~mv2.jpg" alt="M. en C. Diego Méndez"></div><h4>M. en C. Diego Méndez</h4><span>Asistente de Campo</span><p>Soy ecólogo evolutivo; investigo cómo el ambiente urbano moldea las interacciones bióticas, desde micorrizas hasta la polinización y sistemas reproductivos en plantas. Mi interés central es entender cómo la urbanización altera las trayectorias coevolutivas de las interacciones ecológicas. Aspiro a integrar herramientas genéticas en el futuro para expandir mis estudios. Como asistente de investigación, participo en el diseño, colecta y análisis de datos de campo y experimentales.</p></div>
       <div class="person"><div class="ph"><img src="https://static.wixstatic.com/media/3ea251_dd352a3a074d44d5bd57ead9c8814530~mv2.png" alt="M. en C. María Elena García Torres"></div><h4>M. en C. María Elena García Torres</h4><span>Estudiante Doctorado</span><p>Con un interés central en las interacciones ecológicas, mi investigación explora cómo los contrastes ambientales generados por la urbanización influyen en rasgos de respuesta que median las interacciones micorrícicas arbusculares y sus implicaciones para la dinámica ecológica de sistemas urbanos tropicales.</p></div>
       <div class="person"><div class="ph"><img src="https://static.wixstatic.com/media/3ea251_61de4d15010c401186c242fda4de4cd0~mv2.png" alt="M. en C. Lorena Flores Reyes"></div><h4>M. en C. Lorena Flores Reyes</h4><span>Estudiante Doctorado</span><p>Soy una bióloga interesada en saber cómo los ambientes antropogénicos influyen en la evolución de las plantas. En mi investigación doctoral estudié la variación de rasgos funcionales en poblaciones urbanas y rurales de plantas, explorando cómo factores ambientales dan forma a estrategias de tolerancia al estrés abiotico. Mi trabajo incluyó información de campo y experimentos de jardín común para entender cómo las plantas responden a la urbanización. De forma más amplia, me interesan los mecanismos ecológicos y evolutivos que impulsan la adaptación en ambientes cambiantes.</p></div>
