@@ -42,7 +42,7 @@ header{position:sticky;top:0;z-index:50;background:rgba(232,229,222,.88);backdro
 /* HERO */
 .hero{position:relative;padding:56px 0 0}
 .hero-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:56px;align-items:end}
-.hero h1{font-family:var(--serif);font-weight:350;font-size:clamp(48px,6.4vw,92px);line-height:.98;letter-spacing:-.02em;font-variation-settings:"opsz" 144}
+.hero h1{font-size:clamp(40px,5vw,72px)!important;font-family:var(--serif);font-weight:350;font-size:clamp(48px,6.4vw,92px);line-height:.98;letter-spacing:-.02em;font-variation-settings:"opsz" 144}
 .hero h1 em{color:var(--ruellia);font-weight:350}
 .hero p.lead{font-size:18px;max-width:30em;margin:28px 0 36px}
 .btns{display:flex;gap:14px;flex-wrap:wrap}
@@ -166,6 +166,16 @@ footer{background:var(--tinta);color:var(--concreto);padding:72px 0 36px}
 .pi-ads h4{font-size:11px;letter-spacing:.18em;text-transform:uppercase;font-weight:500;margin-bottom:10px}
 .pi-ads p{font-size:14px;margin-bottom:10px}
 @media(max-width:900px){.pi{grid-template-columns:1fr}.pi-ph{position:static;max-width:260px}}
+.hero{padding:0}
+.hero-foto{position:relative;margin:0}
+.hero-foto img{width:100%;height:auto;display:block}
+.hero-foto figcaption{position:absolute;right:18px;bottom:14px;color:#fff;font-family:var(--serif);font-size:15px;text-shadow:0 1px 6px rgba(0,0,0,.45)}
+.hero-tx{display:grid;grid-template-columns:1.1fr 1fr;gap:56px;padding-top:56px;padding-bottom:24px;align-items:start;border-bottom:1px solid var(--concreto-2)}
+.hero-tx h1 em{color:inherit}
+.hero-sub{margin-top:18px;font-size:15px;color:var(--hoja)}
+.hero-tx .lead{margin:6px 0 28px}
+h1 em,h2 em,h3 em{color:inherit!important}
+@media(max-width:900px){.hero-tx{grid-template-columns:1fr;gap:24px}}
 /* NOTA DE PROPUESTA */
 .nota{position:fixed;right:18px;bottom:18px;z-index:200;background:var(--cal);border:1px solid var(--concreto-2);padding:16px 18px;width:270px;font-size:12px;box-shadow:0 12px 40px rgba(0,0,0,.12)}
 .nota b{display:block;font-family:var(--serif);font-size:16px;font-weight:500;margin-bottom:8px}
@@ -206,22 +216,20 @@ footer{background:var(--tinta);color:var(--concreto);padding:72px 0 36px}
 </header>
 
 <section class="hero">
-  <div class="wrap hero-grid">
+  <figure class="hero-foto">
+    <img src="https://static.wixstatic.com/media/3ea251_6620a86288d84672af50675cbecaa0f8~mv2.jpeg" alt="Ruellia nudiflora creciendo en una banqueta">
+    <figcaption><i>Ruellia nudiflora</i></figcaption>
+  </figure>
+  <div class="wrap hero-tx">
     <div>
-      <p class="label" style="color:var(--hoja);margin-bottom:26px">Instituto de Ecología, Unidad Mérida. UNAM</p>
-      <h1>Laboratorio de Ecología <em>Evolutiva Urbana</em></h1>
-      <p class="lead">En el laboratorio estudiamos cómo el surgimiento del ecosistema urbano altera los procesos y patrones ecológicos y evolutivos de los organismos que habitan nuestras ciudades.</p>
-      <div class="btns">
-        <a class="btn solid" href="#investigacion">Proyectos →</a>
-      </div>
+      <h1>Laboratorio de Ecología Evolutiva Urbana</h1>
+      <p class="hero-sub">Instituto de Ecología, Unidad Mérida.<br>UNAM</p>
     </div>
-    <div class="specimen corners">
-      <div class="photo"><img src="https://static.wixstatic.com/media/3ea251_6620a86288d84672af50675cbecaa0f8~mv2.jpeg" alt="Ruellia nudiflora creciendo en una banqueta"></div>
-      <div class="tag"><span class="sp">Ruellia nudiflora</span></div>
+    <div>
+      <p class="lead">En el laboratorio estudiamos cómo el surgimiento del ecosistema urbano altera los procesos y patrones ecológicos y evolutivos de los organismos que habitan nuestras ciudades.</p>
+      <div class="btns"><a class="btn solid" href="#investigacion">Proyectos →</a></div>
     </div>
   </div>
-  <!-- divisor tipo grieta -->
-  <svg class="grieta" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 30 L180 30 L210 22 L236 38 L262 26 L300 30 L520 30 L548 18 L566 34 L590 40 L612 28 L640 30 L900 30 L926 36 L944 20 L972 30 L1200 30 L1222 24 L1240 36 L1262 30 L1440 30" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M566 34 L572 48 L584 54" fill="none" stroke="currentColor" stroke-width="1"/><path d="M944 20 L952 8" fill="none" stroke="currentColor" stroke-width="1"/></svg>
 </section>
 
 <section class="section" id="lab">
@@ -394,7 +402,7 @@ footer{background:var(--tinta);color:var(--concreto);padding:72px 0 36px}
 
 <div class="nota">
   <b>Propuesta «Grieta»</b>
-  Concreto cálido, tinta verde del logo y el violeta de <em>Ruellia</em> como acento. Fraunces + Poppins (la tipografía del logo).
+  Concreto cálido y tinta verde del logo; violeta de <em>Ruellia</em> solo en detalles mínimos. Fraunces + Poppins (la tipografía del logo).
   <div class="sw"><i style="background:#E8E5DE"></i><i style="background:#202E23"></i><i style="background:#4E6A3B"></i><i style="background:#7A5BA6"></i><i style="background:#D6A23E"></i><i style="background:#F6F4EF"></i></div>
 </div>
 </body>
