@@ -5,6 +5,7 @@
 Investigador Asociado "C" de Tiempo Completo
 (SNI I )
 ORCID: 0000-0002-4289-8125
+GitHub: https://github.com/DiegoCmb
 Email: diego.carmona [at] iecologia [dot] unam [dot] mx
 
 Soy un ecólogo evolutivo mexicano, doctorado en el Instituto de Ecología de la UNAM. Actualmente trabajo en el Departamento de Ecología Tropical de la Universidad Autónoma de Yucatán y estoy afiliado a The Institute for Regional Conservation.
