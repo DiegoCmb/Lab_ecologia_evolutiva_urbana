@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Propuesta estética · LEEU</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --concreto:#E8E5DE; --concreto-2:#D6D1C6; --cal:#F6F4EF;
+  --tinta:#202E23; --hoja:#4E6A3B; --ruellia:#7A5BA6; --ruellia-claro:#E6DDF2; --ocre:#D6A23E;
+  --serif:"Fraunces",Georgia,serif; --sans:"Poppins",system-ui,sans-serif;
+  --img:"https://laboratory-website-336e54.netlify.app/.netlify/images?url=";
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);font-weight:300;color:var(--tinta);background:var(--concreto);line-height:1.6;font-size:16px}
+/* textura de concreto sutil */
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:100;opacity:.35;mix-blend-mode:multiply;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.4 0 0 0 0 0.38 0 0 0 0 0.34 0 0 0 .18 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+a{color:inherit}
+img{display:block;max-width:100%}
+.wrap{max-width:1240px;margin:0 auto;padding:0 32px}
+.label{font-family:var(--sans);font-size:11px;letter-spacing:.18em;text-transform:uppercase;font-weight:500}
+.icon{color:var(--tinta);display:inline-block}
+em,.it{font-family:var(--serif);font-style:italic;font-weight:400}
+
+/* NAV */
+header{position:sticky;top:0;z-index:50;background:rgba(232,229,222,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--concreto-2)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:74px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand img{height:44px}
+.brand span{font-size:13px;line-height:1.25;font-weight:400}
+.brand b{font-weight:600;display:block}
+.nav ul{display:flex;gap:28px;list-style:none;font-size:13.5px;font-weight:400}
+.nav ul a{text-decoration:none;padding:6px 0;border-bottom:1.5px solid transparent}
+.nav ul a:hover{border-color:var(--ruellia)}
+.nav .cta{background:var(--tinta);color:var(--cal);padding:10px 18px;border-radius:999px;text-decoration:none;font-size:13px;font-weight:500}
+
+/* HERO */
+.hero{position:relative;padding:56px 0 0}
+.hero-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:56px;align-items:end}
+.hero h1{font-family:var(--serif);font-weight:350;font-size:clamp(48px,6.4vw,92px);line-height:.98;letter-spacing:-.02em;font-variation-settings:"opsz" 144}
+.hero h1 em{color:var(--ruellia);font-weight:350}
+.hero p.lead{font-size:18px;max-width:30em;margin:28px 0 36px}
+.btns{display:flex;gap:14px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 22px;border-radius:999px;font-size:14px;font-weight:500;text-decoration:none;border:1.5px solid var(--tinta)}
+.btn.solid{background:var(--tinta);color:var(--cal)}
+.btn.solid:hover{background:var(--ruellia);border-color:var(--ruellia)}
+.specimen{position:relative}
+.specimen .photo{aspect-ratio:4/5;overflow:hidden;border-radius:2px}
+.specimen .photo img{width:100%;height:100%;object-fit:cover}
+/* esquinas de "banqueta" tomadas del logo */
+.corners::before,.corners::after{content:"";position:absolute;width:44px;height:22px;border-bottom:2px solid var(--tinta);bottom:-12px}
+.corners::before{left:-12px;border-left:2px solid var(--tinta);transform:skewX(-35deg);transform-origin:bottom left}
+.corners::after{right:-12px;border-right:2px solid var(--tinta);transform:skewX(35deg);transform-origin:bottom right}
+.tag{position:absolute;left:-28px;top:38px;background:var(--cal);padding:14px 16px;box-shadow:0 10px 30px rgba(32,46,35,.12);font-size:12px;line-height:1.5;min-width:190px}
+.tag .sp{font-family:var(--serif);font-style:italic;font-size:17px;display:block}
+.tag hr{border:0;border-top:1px dashed var(--concreto-2);margin:8px 0}
+.temp{position:absolute;right:-18px;bottom:64px;background:var(--ocre);color:var(--tinta);width:112px;height:112px;border-radius:50%;display:grid;place-content:center;text-align:center;transform:rotate(-8deg)}
+.temp b{font-family:var(--serif);font-size:34px;font-weight:500;line-height:1}
+.temp span{font-size:10px;letter-spacing:.08em;text-transform:uppercase;font-weight:500}
+
+/* GRIETA divisor */
+.grieta{display:block;width:100%;height:60px;margin:70px 0 0;color:var(--tinta)}
+
+/* PILARES */
+.section{padding:90px 0}
+.sec-head{display:grid;grid-template-columns:1fr 1.4fr;gap:56px;margin-bottom:56px;align-items:end}
+.sec-head h2{font-family:var(--serif);font-weight:350;font-size:clamp(36px,4.2vw,58px);line-height:1.02;letter-spacing:-.015em}
+.sec-head h2 em{color:var(--hoja)}
+.sec-head p{font-size:17px;max-width:36em}
+.pilares{display:grid;grid-template-columns:repeat(4,1fr);border-top:1.5px solid var(--tinta)}
+.pilar{padding:28px 24px 32px;border-right:1px solid var(--concreto-2);display:flex;flex-direction:column;gap:14px;transition:background .25s}
+.pilar:last-child{border-right:0}
+.pilar:hover{background:var(--cal)}
+.pilar .icon svg,.pilar .icon img{height:78px;width:auto}
+.pilar h3{font-family:var(--serif);font-weight:400;font-size:26px;line-height:1.1}
+.pilar h3 em{color:var(--ruellia)}
+.pilar p{font-size:14.5px}
+.pilar .label{color:var(--hoja);margin-top:auto}
+
+/* INVESTIGACIÓN */
+.inv{background:var(--tinta);color:var(--concreto)}
+.inv .sec-head h2 em{color:var(--ruellia-claro)}
+.inv-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.card{background:rgba(246,244,239,.04);border:1px solid rgba(232,229,222,.14);text-decoration:none;display:flex;flex-direction:column;transition:transform .3s,border-color .3s}
+.card:hover{transform:translateY(-4px);border-color:var(--ruellia-claro)}
+.card .ph{aspect-ratio:4/3;overflow:hidden;position:relative}
+.card .ph img{width:100%;height:100%;object-fit:cover;filter:saturate(.85);transition:transform .6s,filter .6s}
+.card:hover .ph img{transform:scale(1.04);filter:saturate(1.05)}
+.card .badge{position:absolute;top:14px;left:14px;width:58px;height:58px;border-radius:50%;background:var(--concreto);display:grid;place-items:center}
+.card .badge img{height:38px;width:auto}
+.card .bd{padding:22px 22px 26px;display:flex;flex-direction:column;gap:10px}
+.card h3{font-family:var(--serif);font-weight:400;font-size:24px;line-height:1.15}
+.card p{font-size:14px;opacity:.8}
+.card .label{color:var(--ocre)}
+
+/* DATOS */
+.datos{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1px solid var(--concreto-2);border-bottom:1px solid var(--concreto-2)}
+.dato{padding:34px 24px;border-right:1px solid var(--concreto-2)}
+.dato:last-child{border:0}
+.dato b{font-family:var(--serif);font-size:56px;font-weight:350;line-height:1;display:block;color:var(--tinta)}
+.dato b sup{font-size:22px;color:var(--ruellia)}
+.dato span{font-size:13.5px}
+
+/* EQUIPO */
+.team{display:grid;grid-template-columns:repeat(5,1fr);gap:22px}
+.person{text-decoration:none}
+.person .ph{aspect-ratio:3/4;overflow:hidden;background:var(--concreto-2);border-radius:999px 999px 4px 4px}
+.person img{width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.05);transition:filter .4s}
+.person:hover img{filter:none}
+.person h4{font-family:var(--serif);font-weight:400;font-size:19px;margin-top:14px;line-height:1.2}
+.person span{font-size:12.5px;color:var(--hoja)}
+
+/* PUBLICACIONES */
+.pubs{list-style:none;border-top:1.5px solid var(--tinta)}
+.pubs li{display:grid;grid-template-columns:110px 1fr 180px 30px;gap:24px;padding:22px 0;border-bottom:1px solid var(--concreto-2);align-items:baseline}
+.pubs .yr{font-family:var(--serif);font-size:22px}
+.pubs .t{font-family:var(--serif);font-size:20px;line-height:1.3}
+.pubs .a{font-size:13px;display:block;margin-top:4px}
+.pubs .j{font-size:13px;font-style:italic}
+.pubs li:hover .t{color:var(--ruellia)}
+
+/* ARTE + CONTACTO */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:0;background:var(--cal)}
+.split .ph{min-height:460px}
+.split .ph img{width:100%;height:100%;object-fit:cover}
+.split .tx{padding:72px 64px;display:flex;flex-direction:column;gap:20px;justify-content:center}
+.split h2{font-family:var(--serif);font-weight:350;font-size:48px;line-height:1.05}
+.split h2 em{color:var(--ruellia)}
+
+footer{background:var(--tinta);color:var(--concreto);padding:72px 0 36px}
+.foot{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:40px}
+.foot img{height:70px;filter:invert(1) brightness(1.6)}
+.foot h5{font-size:11px;letter-spacing:.18em;text-transform:uppercase;font-weight:500;margin-bottom:14px;color:var(--ocre)}
+.foot ul{list-style:none;font-size:14px;line-height:2}
+.foot a{text-decoration:none;opacity:.85}
+.foot .big{font-family:var(--serif);font-size:28px;font-weight:350;line-height:1.15;margin-top:18px}
+.legal{margin-top:56px;padding-top:22px;border-top:1px solid rgba(232,229,222,.15);font-size:12px;display:flex;justify-content:space-between;opacity:.7}
+
+.inst{display:flex;align-items:center;gap:36px;margin-top:48px;padding-top:28px;border-top:1px solid rgba(232,229,222,.15);flex-wrap:wrap}
+.inst img{height:64px;width:auto;filter:brightness(0) invert(.92)}
+/* NOTA DE PROPUESTA */
+.nota{position:fixed;right:18px;bottom:18px;z-index:200;background:var(--cal);border:1px solid var(--concreto-2);padding:16px 18px;width:270px;font-size:12px;box-shadow:0 12px 40px rgba(0,0,0,.12)}
+.nota b{display:block;font-family:var(--serif);font-size:16px;font-weight:500;margin-bottom:8px}
+.sw{display:flex;gap:6px;margin-top:10px}
+.sw i{width:30px;height:30px;border-radius:50%;border:1px solid rgba(0,0,0,.1)}
+
+@media (max-width:900px){
+  .hero-grid,.sec-head,.split{grid-template-columns:1fr}
+  .pilares,.datos{grid-template-columns:1fr 1fr}
+  .inv-grid{grid-template-columns:1fr}
+  .team{grid-template-columns:repeat(2,1fr)}
+  .nav ul{display:none}
+  .pubs li{grid-template-columns:70px 1fr}
+  .pubs .j,.pubs .ar{display:none}
+  .foot{grid-template-columns:1fr 1fr}
+  .tag{left:12px}
+  .nota{display:none}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#">
+      <img src="../../sitio/assets/logos/iconos/08_icono_original_brote.svg" alt="">
+      <span>Laboratorio de<b>Ecología Evolutiva Urbana</b></span>
+    </a>
+    <ul>
+      <li><a href="#lab">El laboratorio</a></li>
+      <li><a href="#investigacion">Investigación</a></li>
+      <li><a href="#equipo">Equipo</a></li>
+      <li><a href="#publicaciones">Publicaciones</a></li>
+      <li><a href="#arte">Arte</a></li>
+    </ul>
+    <a class="cta" href="#contacto">Contacto</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="label" style="color:var(--hoja);margin-bottom:26px">UNAM · Instituto de Ecología · Unidad Mérida</p>
+      <h1>La vida <em>se abre paso</em> entre el concreto.</h1>
+      <p class="lead">Estudiamos cómo la urbanización moldea la ecología y la evolución de las plantas que crecen en las banquetas de las ciudades tropicales de la península de Yucatán.</p>
+      <div class="btns">
+        <a class="btn solid" href="#investigacion">Conoce la investigación →</a>
+        <a class="btn" href="#contacto">Haz tu tesis con nosotros</a>
+      </div>
+    </div>
+    <div class="specimen corners">
+      <div class="photo"><img src="https://laboratory-website-336e54.netlify.app/.netlify/images?url=%2Fimg%2F3ea251_6620a86288d84672af50675cbecaa0f8~mv2.jpeg&w=1200&fm=webp" alt="Ruellia nudiflora creciendo en una banqueta"></div>
+      <div class="tag">
+        <span class="label" style="color:var(--hoja)">Ficha de campo · 01</span>
+        <span class="sp">Ruellia nudiflora</span>
+        <hr>
+        Banqueta, centro de Mérida<br>21.0° N · 89.6° O
+      </div>
+      <div class="temp"><b>55°</b><span>en la<br>banqueta</span></div>
+    </div>
+  </div>
+  <!-- divisor tipo grieta -->
+  <svg class="grieta" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 30 L180 30 L210 22 L236 38 L262 26 L300 30 L520 30 L548 18 L566 34 L590 40 L612 28 L640 30 L900 30 L926 36 L944 20 L972 30 L1200 30 L1222 24 L1240 36 L1262 30 L1440 30" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M566 34 L572 48 L584 54" fill="none" stroke="currentColor" stroke-width="1"/><path d="M944 20 L952 8" fill="none" stroke="currentColor" stroke-width="1"/></svg>
+</section>
+
+<section class="section" id="lab">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>La ciudad como <em>laboratorio evolutivo.</em></h2>
+      <p>Las ciudades crecen más rápido en los trópicos, donde vive la mayor biodiversidad del mundo. Usamos el contraste urbano–rural y múltiples ciudades para entender qué patrones de adaptación se repiten, y llevamos ese conocimiento a la ciudad misma.</p>
+    </div>
+    <div class="pilares">
+      <div class="pilar">
+        <span class="icon"><img src="../../sitio/assets/logos/iconos/03_icono_ruderales.svg" alt=""></span>
+        <h3>Ecología <em>en</em> la ciudad</h3>
+        <p>Investigación básica sobre las plantas banqueteras: rasgos, reproducción y adaptación al estrés urbano.</p>
+        <span class="label">Ciencia básica</span>
+      </div>
+      <div class="pilar">
+        <span class="icon"><img src="../../sitio/assets/logos/iconos/01_icono_multiespecifico.svg" alt=""></span>
+        <h3>Ecología <em>de</em> la ciudad</h3>
+        <p>Datos sobre cómo funciona el ecosistema urbano completo, de los suelos a los polinizadores.</p>
+        <span class="label">Datos urbanos</span>
+      </div>
+      <div class="pilar">
+        <span class="icon"><img src="../../sitio/assets/logos/iconos/02_icono_azotea_verde.svg" alt=""></span>
+        <h3>Ecología <em>para</em> la ciudad</h3>
+        <p>Soluciones basadas en la naturaleza: azoteas verdes mínimas, arbolado urbano y 44 estaciones meteorológicas.</p>
+        <span class="label">Soluciones</span>
+      </div>
+      <div class="pilar">
+        <span class="icon"><img src="../../sitio/assets/logos/iconos/05_icono_flor_minimalista.svg" alt=""></span>
+        <h3>Ciencia <em>y</em> arte</h3>
+        <p>Nativas de la Calle y Grieta fértil: proyectos visuales para mirar de nuevo la flora de la banqueta.</p>
+        <span class="label">Divulgación</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section inv" id="investigacion">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Preguntas que nacen <em>a pie de calle.</em></h2>
+      <p>Cada línea de investigación tiene su propio pictograma, derivado del logo del laboratorio, para que el sitio entero hable el mismo idioma visual.</p>
+    </div>
+    <div class="inv-grid">
+      <a class="card" href="#">
+        <div class="ph"><img src="https://laboratory-website-336e54.netlify.app/.netlify/images?url=%2Fimg%2F3ea251_0f583d212f8843fc9cdda853567be4c7~mv2.jpg&w=900&fm=webp" alt=""><span class="badge"><img src="../../sitio/assets/logos/iconos/05_icono_flor_minimalista.svg" alt=""></span></div>
+        <div class="bd"><span class="label">Reproducción</span><h3>Evolución del sistema reproductivo</h3><p>Evolución paralela de un sistema de apareamiento mixto en distintas ciudades tropicales.</p></div>
+      </a>
+      <a class="card" href="#">
+        <div class="ph"><img src="https://laboratory-website-336e54.netlify.app/.netlify/images?url=%2Fimg%2F3ea251_b431053a760e4b71a167be0fb5e82aca~mv2.jpg&w=900&fm=webp" alt=""><span class="badge"><img src="../../sitio/assets/logos/iconos/03_icono_ruderales.svg" alt=""></span></div>
+        <div class="bd"><span class="label">Comunidades</span><h3>Convergencias en las plantas banqueteras</h3><p>Rasgos de respuesta al estrés que se repiten en la comunidad de plantas de banqueta.</p></div>
+      </a>
+      <a class="card" href="#">
+        <div class="ph"><img src="https://laboratory-website-336e54.netlify.app/.netlify/images?url=%2Fimg%2F3ea251_8440a564065c42ed8cfcb11e8fcb395c~mv2.jpg&w=900&fm=webp" alt=""><span class="badge"><img src="../../sitio/assets/logos/iconos/04_icono_raices_nodulos.svg" alt=""></span></div>
+        <div class="bd"><span class="label">Interacciones</span><h3>Alianzas micorrícicas bajo el suelo</h3><p>Cómo el enriquecimiento de fósforo en suelos urbanos cambia la relación con los hongos.</p></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="padding-bottom:0">
+  <div class="wrap datos">
+    <div class="dato"><b>55<sup>°C</sup></b><span>temperatura que alcanza la superficie de una banqueta en Yucatán</span></div>
+    <div class="dato"><b>44</b><span>estaciones meteorológicas planeadas en Mérida</span></div>
+    <div class="dato"><b>9</b><span>personas en el equipo, de servicio social a doctorado</span></div>
+    <div class="dato"><b>1</b><span>genoma <em>de novo</em> de <em>Ruellia nudiflora</em> en desarrollo</span></div>
+  </div>
+</section>
+
+<section class="section" id="equipo">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Las personas <em>detrás de la lupa.</em></h2>
+      <p>Estudiantes de licenciatura, maestría y doctorado trabajando en campo, laboratorio y bioinformática.</p>
+    </div>
+    <div class="team">
+      <a class="person" href="#"><div class="ph"><img src="https://laboratory-website-336e54.netlify.app/.netlify/images?url=%2Fimg%2F3ea251_1a044e1dcf764f2291ea66a1b592fedd~mv2.png&w=500&fm=webp" alt=""></div><h4>Dr. Diego Carmona</h4><span>Responsable del laboratorio</span></a>
+      <a class="person" href="#"><div class="ph"><img src="https://laboratory-website-336e54.netlify.app/.netlify/images?url=%2Fimg%2F3ea251_c69abc83334445cda7fc265a234b8fb5~mv2.jpg&w=500&fm=webp" alt=""></div><h4>M. en C. Diego Méndez</h4><span>Asistente de campo</span></a>
+      <a class="person" href="#"><div class="ph"><img src="https://laboratory-website-336e54.netlify.app/.netlify/images?url=%2Fimg%2F3ea251_dd352a3a074d44d5bd57ead9c8814530~mv2.png&w=500&fm=webp" alt=""></div><h4>M. en C. María Elena García</h4><span>Doctorado · micorrizas</span></a>
+      <a class="person" href="#"><div class="ph"><img src="https://laboratory-website-336e54.netlify.app/.netlify/images?url=%2Fimg%2F3ea251_61de4d15010c401186c242fda4de4cd0~mv2.png&w=500&fm=webp" alt=""></div><h4>M. en C. Lorena Flores</h4><span>Doctorado · rasgos al estrés</span></a>
+      <a class="person" href="#"><div class="ph"><img src="https://laboratory-website-336e54.netlify.app/.netlify/images?url=%2Fimg%2F3ea251_157dabaa5be443ad9b10e39aaccc4fbe~mv2.jpeg&w=500&fm=webp" alt=""></div><h4>Ana Cristina Castillo</h4><span>Maestría · genómica</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="publicaciones" style="padding-top:20px">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Publicaciones <em>recientes.</em></h2>
+      <p>Cada referencia enlaza al artículo. La lista completa vivirá en un archivo de datos fácil de actualizar.</p>
+    </div>
+    <ul class="pubs">
+      <li><span class="yr">En prensa</span><div><span class="t">Evolución paralela de un sistema reproductivo mixto en ciudades tropicales</span><span class="a">Méndez et al.</span></div><span class="j">Biotropica</span><span class="ar">↗</span></li>
+      <li><span class="yr">2025</span><div><span class="t">Urbanización y rasgos de respuesta al estrés en una hierba exótica</span><span class="a">Flores-Reyes et al.</span></div><span class="j">Urban Ecosystems</span><span class="ar">↗</span></li>
+      <li><span class="yr">2025</span><div><span class="t">Urban biological evolution in tropical cities</span><span class="a">Carmona et al.</span></div><span class="j">Ecology of Tropical Cities · Springer</span><span class="ar">↗</span></li>
+      <li><span class="yr">2024</span><div><span class="t">Enriquecimiento de fósforo en suelos urbanos y asociaciones micorrícicas</span><span class="a">Méndez et al.</span></div><span class="j">Plant Biology</span><span class="ar">↗</span></li>
+    </ul>
+  </div>
+</section>
+
+<section id="arte">
+  <div class="split">
+    <div class="ph"><img src="https://laboratory-website-336e54.netlify.app/.netlify/images?url=%2Fimg%2F3ea251_e9a0b734c5ca45b4aa91b06aa67e0c8c~mv2.jpeg&w=1200&fm=webp" alt=""></div>
+    <div class="tx" id="contacto">
+      <span class="label" style="color:var(--hoja)">Únete · Colabora</span>
+      <h2>¿Te interesa la naturaleza <em>de tu ciudad?</em></h2>
+      <p>Buscamos estudiantes de tesis, servicio social y colaboraciones en ecología urbana, genómica y soluciones basadas en la naturaleza.</p>
+      <div class="btns"><a class="btn solid" href="#">Escríbenos →</a><a class="btn" href="#">Ver proyectos de arte</a></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <img src="../../sitio/assets/logos/iconos/08_icono_original_brote.svg" alt="">
+        <p class="big">Ecología y evolución<br><em>desde los trópicos.</em></p>
+      </div>
+      <div><h5>Sitio</h5><ul><li><a href="#">El laboratorio</a></li><li><a href="#">Investigación</a></li><li><a href="#">Equipo</a></li><li><a href="#">Publicaciones</a></li><li><a href="#">Noticias</a></li></ul></div>
+      <div><h5>Comunidad</h5><ul><li><a href="https://www.eesu.mx/">EESU</a></li><li><a href="https://www.ama-yucatan.mx/">AMA Yucatán</a></li><li><a href="https://arboles-y-plantas-de-uso-urbano-yuc.netlify.app/">Catálogo de plantas</a></li><li><a href="https://www.regionalconservation.org/">IRC</a></li></ul></div>
+      <div><h5>Dónde estamos</h5><ul style="line-height:1.6"><li>Instituto de Ecología, UNAM<br>Unidad Mérida</li><li style="margin-top:8px">Carretera Mérida–Tetiz km 4.5<br>Ucú, Yucatán, C.P. 97357</li></ul></div>
+    </div>
+    <div class="inst">
+      <span class="label" style="color:var(--ocre)">Con el respaldo de</span>
+      <img src="../../sitio/assets/logos/institucionales/unam.png" alt="Universidad Nacional Autónoma de México (UNAM)">
+      <img src="../../sitio/assets/logos/institucionales/instituto-ecologia.png" alt="Instituto de Ecología, UNAM">
+    </div>
+    <div class="legal"><span>© 2026 Laboratorio de Ecología Evolutiva Urbana</span><span>Hecho con plantas de banqueta 🌱</span></div>
+  </div>
+</footer>
+
+<div class="nota">
+  <b>Propuesta «Grieta»</b>
+  Concreto cálido, tinta verde del logo y el violeta de <em>Ruellia</em> como acento. Fraunces + Poppins (la tipografía del logo).
+  <div class="sw"><i style="background:#E8E5DE"></i><i style="background:#202E23"></i><i style="background:#4E6A3B"></i><i style="background:#7A5BA6"></i><i style="background:#D6A23E"></i><i style="background:#F6F4EF"></i></div>
+</div>
+</body>
+</html>

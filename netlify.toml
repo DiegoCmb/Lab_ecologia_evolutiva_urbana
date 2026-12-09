@@ -1,0 +1,9 @@
+# Configuración de Netlify: publica la carpeta "sitio" tal cual (sin paso de compilación).
+[build]
+  publish = "sitio"
+  command = ""
+
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"

@@ -1,0 +1,6 @@
+.DS_Store
+*.zip
+fuentes/fotos-originales/
+node_modules/
+.netlify/
+logos_leeu_completos_svg_png/
