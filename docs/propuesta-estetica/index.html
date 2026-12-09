@@ -176,6 +176,9 @@ footer{background:var(--tinta);color:var(--concreto);padding:72px 0 36px}
 .hero-tx .lead{margin:6px 0 28px}
 h1 em,h2 em,h3 em{color:inherit!important}
 @media(max-width:900px){.hero-tx{grid-template-columns:1fr;gap:24px}}
+.hero-tx{align-items:end!important}
+.hero-side{display:flex;flex-direction:column;gap:22px;align-items:flex-start;padding-bottom:10px}
+.hero-side .hero-sub{margin:0}
 /* NOTA DE PROPUESTA */
 .nota{position:fixed;right:18px;bottom:18px;z-index:200;background:var(--cal);border:1px solid var(--concreto-2);padding:16px 18px;width:270px;font-size:12px;box-shadow:0 12px 40px rgba(0,0,0,.12)}
 .nota b{display:block;font-family:var(--serif);font-size:16px;font-weight:500;margin-bottom:8px}
@@ -221,12 +224,9 @@ h1 em,h2 em,h3 em{color:inherit!important}
     <figcaption><i>Ruellia nudiflora</i></figcaption>
   </figure>
   <div class="wrap hero-tx">
-    <div>
-      <h1>Laboratorio de Ecología Evolutiva Urbana</h1>
+    <h1>Laboratorio de Ecología Evolutiva Urbana</h1>
+    <div class="hero-side">
       <p class="hero-sub">Instituto de Ecología, Unidad Mérida.<br>UNAM</p>
-    </div>
-    <div>
-      <p class="lead">En el laboratorio estudiamos cómo el surgimiento del ecosistema urbano altera los procesos y patrones ecológicos y evolutivos de los organismos que habitan nuestras ciudades.</p>
       <div class="btns"><a class="btn solid" href="#investigacion">Proyectos →</a></div>
     </div>
   </div>
@@ -235,7 +235,7 @@ h1 em,h2 em,h3 em{color:inherit!important}
 <section class="section" id="lab">
   <div class="wrap">
     <div class="sec-head">
-      <h2>Sobre el laboratorio <em>Ecología Evolutiva Urbana</em></h2>
+      <h2>Sobre el laboratorio</h2>
       <div class="prosa">
         <p class="lead2">En el laboratorio estudiamos cómo el surgimiento del ecosistema urbano altera los procesos y patrones ecológicos y evolutivos de los organismos que habitan nuestras ciudades.</p>
         <p>El impacto de la urbanización en los procesos que originan y mantienen la biodiversidad ocurre a nivel planetario, pero es muy poco estudiado en la región que alberga la mayor biodiversidad del mundo: los trópicos.</p>
