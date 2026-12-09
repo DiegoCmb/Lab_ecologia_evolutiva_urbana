@@ -179,6 +179,15 @@ h1 em,h2 em,h3 em{color:inherit!important}
 .hero-tx{align-items:end!important}
 .hero-side{display:flex;flex-direction:column;gap:22px;align-items:flex-start;padding-bottom:10px}
 .hero-side .hero-sub{margin:0}
+.brand{display:flex;align-items:center;gap:0}
+.inst-logo{display:flex;align-items:center;padding-right:18px;margin-right:18px;border-right:1px solid var(--concreto-2);height:46px}
+.inst-logo img{height:46px;width:auto}
+.ph-logo{display:grid;place-items:center;height:46px;min-width:46px;padding:0 8px;border:1px dashed var(--hoja);font-size:11px;font-weight:500;color:var(--hoja)}
+.lab-logo{display:flex;align-items:center;gap:12px;text-decoration:none}
+.lab-logo img{height:44px}
+.lab-logo span{font-size:13px;line-height:1.25;font-weight:400}
+.lab-logo b{font-weight:600;display:block}
+@media(max-width:900px){.lab-logo span{display:none}}
 /* NOTA DE PROPUESTA */
 .nota{position:fixed;right:18px;bottom:18px;z-index:200;background:var(--cal);border:1px solid var(--concreto-2);padding:16px 18px;width:270px;font-size:12px;box-shadow:0 12px 40px rgba(0,0,0,.12)}
 .nota b{display:block;font-family:var(--serif);font-size:16px;font-weight:500;margin-bottom:8px}
@@ -203,10 +212,11 @@ h1 em,h2 em,h3 em{color:inherit!important}
 
 <header>
   <div class="wrap nav">
-    <a class="brand" href="#">
-      <img src="../../sitio/assets/logos/iconos/08_icono_original_brote.svg" alt="">
-      <span>Laboratorio de<b>Ecología Evolutiva Urbana</b></span>
-    </a>
+    <div class="brand">
+      <a class="inst-logo" href="https://www.unam.mx/"><img src="../../sitio/assets/logos/institucionales/unam.png" alt="UNAM" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'ph-logo',textContent:'UNAM'}))"></a>
+      <a class="inst-logo" href="https://www.iecologia.unam.mx/"><img src="../../sitio/assets/logos/institucionales/instituto-ecologia.png" alt="Instituto de Ecología, UNAM" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'ph-logo',textContent:'IE'}))"></a>
+      <a class="lab-logo" href="#"><img src="../../sitio/assets/logos/iconos/08_icono_original_brote.svg" alt=""><span>Laboratorio de<b>Ecología Evolutiva Urbana</b></span></a>
+    </div>
     <ul>
       <li><a href="#lab">Sobre el Lab</a></li>
       <li><a href="#investigacion">Proyectos</a></li>
