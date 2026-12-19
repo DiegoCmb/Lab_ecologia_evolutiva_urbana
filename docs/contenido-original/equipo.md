@@ -51,7 +51,4 @@ Analizo cómo la radiación solar en ambientes urbanos y rurales influye en atri
 ## Lic. Jesús Noh Dzul · Estudiante de Licenciatura
 En las ciudades, el peso de semillas es un factor importante para la supervivencia y el establecimiento de las plántulas ante las condiciones ambientales extremas. Mi objetivo es evaluar como la urbanización influye divergencias genéticas en la asignación de recursos a la semilla en R. nudiflora en torno a 5 ciudad de la península.
 
-## Ricardo Galván López · Servicio social
-Soy estudiante de octavo semestre de biología en la UADY. Me interesa la ecología y la evolución de vertebrados en entornos urbanos. Actualmente estoy realizando mi servicio en el laboratorio, donde apoyo en la medición de hojas y la captura de datos.
-
 <!-- Nota: URL actual del Catálogo digital: https://plantasurbanasyucatan.org/ (antes arboles-y-plantas-de-uso-urbano-yuc.netlify.app) -->
