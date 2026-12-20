@@ -143,7 +143,11 @@ footer{background:var(--tinta);color:var(--concreto);padding:72px 0 36px}
 .inst{display:flex;align-items:center;gap:36px;margin-top:48px;padding-top:28px;border-top:1px solid rgba(232,229,222,.15);flex-wrap:wrap}
 .inst img{height:64px;width:auto;filter:brightness(0) invert(.92)}
 #lab .sec-head{align-items:start}
-#lab .sec-head h2{position:sticky;top:110px}
+#lab .lab-izq{position:sticky;top:110px}
+.lab-foto{display:block;width:100%;max-width:360px;margin-top:40px;border-radius:4px}
+.team-mapa{grid-column:span 2;margin:0}
+.team-mapa img{display:block;width:100%;max-width:420px;border-radius:4px}
+@media(max-width:900px){#lab .lab-izq{position:static}.lab-foto{max-width:280px;margin-top:24px}}
 .prosa p{font-size:16.5px;max-width:38em;margin-bottom:1em}
 .prosa .lead2{font-family:var(--serif);font-size:24px;line-height:1.35;font-weight:350}
 .eesu{display:flex;justify-content:space-between;align-items:center;gap:32px;margin-top:40px;padding:26px 28px;background:var(--cal);flex-wrap:wrap}
@@ -253,7 +257,10 @@ h1 em,h2 em,h3 em{color:inherit!important}
 <section class="section" id="lab">
   <div class="wrap">
     <div class="sec-head">
-      <h2>Sobre el laboratorio</h2>
+      <div class="lab-izq">
+        <h2>Sobre el laboratorio</h2>
+        <img class="lab-foto" loading="lazy" src="assets/img/inicio/ruellia-abeja-melipona.jpg" alt="Abeja melipona visitando una flor de Ruellia nudiflora">
+      </div>
       <div class="prosa">
         <p class="lead2">En el laboratorio estudiamos cómo el surgimiento del ecosistema urbano altera los procesos y patrones ecológicos y evolutivos de los organismos que habitan nuestras ciudades.</p>
         <p>El impacto de la urbanización en los procesos que originan y mantienen la biodiversidad ocurre a nivel planetario, pero es muy poco estudiado en la región que alberga la mayor biodiversidad del mundo: los trópicos.</p>
@@ -368,6 +375,7 @@ h1 em,h2 em,h3 em{color:inherit!important}
       <div class="person"><div class="ph"><img loading="lazy" src="assets/img/equipo/cristian-cardena.webp" alt="Cristian Cardeña Benítez"></div><h4>Cristian Cardeña Benítez</h4><span>Estudiante de Licenciatura</span><p>¿Afectan la orientación de las aceras y la urbanización el éxito de Ruellia nudiflora? Mi proyecto adapta el "Efecto Ladera" al entorno urbano e integra el gradiente Urbano-Rural para evaluar cómo la orientación y la urbanización determinan la supervivencia de esta planta.</p></div>
       <div class="person"><div class="ph"><img loading="lazy" src="assets/img/equipo/lesly-matu-pech.webp" alt="Lesly Matú Pech"></div><h4>Lesly Matú Pech</h4><span>Estudiante de Licenciatura</span><p>Analizo cómo la radiación solar en ambientes urbanos y rurales influye en atributos foliares de Ruellia nudiflora. Evalúo variaciones en tricomas, área foliar y producción de hojas para comprender las respuestas adaptativas al estrés por radiación solar en un gradiente urbano, y el efecto de la orientación de las banquetas en las que crece esta hierba</p></div>
       <div class="person"><div class="ph"><img loading="lazy" src="assets/img/equipo/jesus-noh-dzul.webp" alt="Lic. Jesús Noh Dzul"></div><h4>Lic. Jesús Noh Dzul</h4><span>Estudiante de Licenciatura</span><p>En las ciudades, el peso de semillas es un factor importante para la supervivencia y el establecimiento de las plántulas ante las condiciones ambientales extremas. Mi objetivo es evaluar como la urbanización influye divergencias genéticas en la asignación de recursos a la semilla en R. nudiflora en torno a 5 ciudad de la península.</p></div>
+      <figure class="team-mapa"><img loading="lazy" src="assets/img/equipo/mapa-merida.jpg" alt="Mapa de Mérida por colores"></figure>
     </div>
   </div>
 </section>
