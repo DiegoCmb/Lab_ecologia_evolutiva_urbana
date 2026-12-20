@@ -154,21 +154,28 @@ footer{background:var(--tinta);color:var(--concreto);padding:72px 0 36px}
 .person p{font-size:14px;margin-top:10px}
 .pubs li{grid-template-columns:110px 1fr!important}
 .pubs .ref{font-size:15px;line-height:1.55}
-.pi{display:grid;grid-template-columns:300px 1fr;gap:56px;padding:40px 0 64px;margin-bottom:56px;border-bottom:1px solid var(--concreto-2);align-items:start}
-.pi-ph{position:sticky;top:110px;aspect-ratio:3/4;overflow:hidden;border-radius:999px 999px 4px 4px;background:var(--concreto-2)}
-.pi-ph img{width:100%;height:100%;object-fit:cover}
-.pi h3{font-family:var(--serif);font-weight:400;font-size:36px;line-height:1.1;margin-bottom:12px}
-.pi-tx>p{max-width:40em;margin-bottom:1em;font-size:16px}
-.pi-meta{font-size:14px!important;color:var(--hoja);margin-bottom:24px!important}
-.pi-roles{list-style:none;margin:28px 0;border-top:1.5px solid var(--tinta)}
-.pi-roles li{padding:14px 0;border-bottom:1px solid var(--concreto-2);font-size:15px}
+.pi{display:grid;grid-template-columns:220px 1fr;gap:40px;padding:8px 0 40px;margin-bottom:48px;border-bottom:1px solid var(--concreto-2);align-items:start}
+.pi-ph{aspect-ratio:1/1;overflow:hidden;border-radius:4px;background:var(--concreto-2)}
+.pi-ph img{width:100%;height:100%;object-fit:cover;object-position:center 30%}
+.pi-tag{display:inline-block;font-size:11px;letter-spacing:.18em;text-transform:uppercase;font-weight:500;color:var(--hoja);margin-bottom:8px}
+.pi h3{font-family:var(--serif);font-weight:400;font-size:28px;line-height:1.15;margin-bottom:10px}
+.pi-tx>p,.pi-more>p{max-width:46em;margin-bottom:1em;font-size:15px}
+.pi-meta{font-size:13.5px!important;color:var(--hoja);margin-bottom:18px!important}
+.pi-more summary{cursor:pointer;font-size:13px;font-weight:500;color:var(--tinta);text-decoration:underline;text-underline-offset:3px;margin:4px 0 8px;list-style:none}
+.pi-more summary::-webkit-details-marker{display:none}
+.pi-more[open] summary{margin-bottom:16px}
+.pi-more[open] summary .mas{display:none}.pi-more:not([open]) summary .menos{display:none}
+.pi-roles{list-style:none;margin:24px 0;border-top:1.5px solid var(--tinta)}
+.pi-roles li{padding:12px 0;border-bottom:1px solid var(--concreto-2);font-size:14.5px}
 .pi-ads h4{font-size:11px;letter-spacing:.18em;text-transform:uppercase;font-weight:500;margin-bottom:10px}
 .pi-ads p{font-size:14px;margin-bottom:10px}
-@media(max-width:900px){.pi{grid-template-columns:1fr}.pi-ph{position:static;max-width:260px}}
+.person .ph{border-radius:4px!important}
+@media(max-width:900px){.pi{grid-template-columns:1fr;gap:20px}.pi-ph{max-width:220px}}
 .hero{padding:0}
-.hero-foto{position:relative;margin:0}
-.hero-foto img{width:100%;height:auto;display:block}
-.hero-foto figcaption{position:absolute;right:18px;bottom:14px;color:#fff;font-family:var(--serif);font-size:15px;text-shadow:0 1px 6px rgba(0,0,0,.45)}
+.hero-foto{position:relative;max-width:1240px;margin:28px auto 0;padding:0 32px}
+.hero-foto img{width:100%;aspect-ratio:21/8;object-fit:cover;object-position:center 45%;display:block;border-radius:4px}
+@media(max-width:700px){.hero-foto{padding:0 16px;margin-top:16px}.hero-foto img{aspect-ratio:4/3}}
+.hero-foto figcaption{position:absolute;right:50px;bottom:14px;color:#fff;font-family:var(--serif);font-size:15px;text-shadow:0 1px 6px rgba(0,0,0,.45)}
 .hero-tx{display:grid;grid-template-columns:1.1fr 1fr;gap:56px;padding-top:56px;padding-bottom:24px;align-items:start;border-bottom:1px solid var(--concreto-2)}
 .hero-tx h1 em{color:inherit}
 .hero-sub{margin-top:18px;font-size:15px;color:var(--hoja)}
@@ -327,9 +334,12 @@ h1 em,h2 em,h3 em{color:inherit!important}
     <article class="pi">
       <div class="pi-ph"><img loading="lazy" src="/assets/img/equipo/diego-carmona.webp" alt="Dr. Diego Carmona"></div>
       <div class="pi-tx">
+        <span class="pi-tag">Investigador principal</span>
         <h3>Dr. Diego Carmona</h3>
         <p class="pi-meta">Investigador Asociado "C" de Tiempo Completo<br>(SNI I )<br>ORCID: <a href="https://orcid.org/0000-0002-4289-8125">0000-0002-4289-8125</a><br>GitHub: <a href="https://github.com/DiegoCmb">github.com/DiegoCmb</a><br>Email: diego.carmona [at] iecologia [dot] unam [dot] mx</p>
         <p>Soy un ecólogo evolutivo mexicano, doctorado en el Instituto de Ecología de la UNAM. Actualmente trabajo en el Departamento de Ecología Tropical de la Universidad Autónoma de Yucatán y estoy afiliado a The Institute for Regional Conservation.</p>
+        <details class="pi-more">
+          <summary><span class="mas">Leer biografía completa</span><span class="menos">Mostrar menos</span></summary>
         <p>Me interesa estudiar la evolución de las interacciones bióticas en general, aunque he trabajado principalmente en la evolución de defensas en plantas. Actualmente, estoy enfocado en entender la evolución de atributos funcionales en respuesta al estrés biótico y abiótico en contextos urbanos, con el objetivo de generar una visión más integrada sobre el papel de las interacciones bióticas en la colonización de los ecosistemas urbanos.</p>
         <p>Integro aproximaciones de ecología tradicional, genética cuantitativa, metaanálisis y genómica. Mi trabajo se centra en la ecología evolutiva urbana de plantas que habitan las banquetas de ciudades en la Península de Yucatán, donde las superficies pueden alcanzar hasta 55 °C. En este contexto, utilizo múltiples ciudades para evaluar la consistencia de los patrones ecológicos y evolutivos, particularmente en Ruellia nudiflora.</p>
         <p>Actualmente desarrollo un proyecto en el que, a partir de la caracterización de comunidades de plantas de banquetas, busco evaluar las convergencias funcionales que permiten a estas hierbas colonizar este ambiente altamente urbanizado.</p>
@@ -344,6 +354,7 @@ h1 em,h2 em,h3 em{color:inherit!important}
           <p>- Instituto de Ecología, Unidad Mérida, UNAM.<br>Dirección: Tablaje Catastral N° 6998, Carretera Mérida–Tetiz Km 4.5, Municipio de Ucú, Yucatán, México, C.P. 97357</p>
           <p>- Asociado a The Institute for Regional Conservation (IRC).<br>Dirección Delray Beach, FL 33483, U.S.A.</p>
         </div>
+        </details>
       </div>
     </article>
     <div class="team">
