@@ -396,7 +396,18 @@ h1 em,h2 em,h3 em{color:inherit!important}
       <h2>Contáctanos</h2>
       <p>Email<br><b style="font-weight:500">diego.carmona [at] iecologia [dot] unam [dot] mx</b></p>
       <p>Dirección<br>Instituto de Ecología, Unidad Mérida, UNAM. Tablaje Catastral N° 6998, Carretera Mérida–Tetiz Km 4.5, Municipio de Ucú, Yucatán, México, C.P. 97357</p>
-      <div class="btns"><a class="btn solid" href="#">Enviar mensaje</a></div>
+      <div class="btns"><a class="btn solid" id="btn-correo" href="#contacto">Enviar mensaje</a><button type="button" class="btn" id="btn-copiar" style="background:none;cursor:pointer;font-family:inherit;color:inherit">Copiar correo</button></div>
+      <script>
+        (function(){
+          var c=['diego.carmona','iecologia.unam.mx'].join('@');
+          document.getElementById('btn-correo').href='mailto:'+c;
+          var b=document.getElementById('btn-copiar');
+          b.addEventListener('click',function(){
+            var ok=function(){b.textContent='Correo copiado';setTimeout(function(){b.textContent='Copiar correo'},2500)};
+            if(navigator.clipboard){navigator.clipboard.writeText(c).then(ok,function(){prompt('Copia el correo:',c)})}else{prompt('Copia el correo:',c)}
+          });
+        })();
+      </script>
     </div>
   </div>
 </section>
