@@ -118,6 +118,14 @@ header{position:sticky;top:0;z-index:50;background:rgba(232,229,222,.88);backdro
 .person span{font-size:12.5px;color:var(--hoja)}
 
 /* PUBLICACIONES */
+.news{list-style:none;border-top:1.5px solid var(--tinta)}
+.news li{display:grid;grid-template-columns:180px 1fr;gap:24px;padding:22px 0;border-bottom:1px solid var(--concreto-2)}
+.news .fe{font-size:13px;color:var(--hoja)}
+.news h3{font-family:var(--serif);font-weight:500;font-size:20px;margin-bottom:6px}
+.news p{font-size:15px;line-height:1.6;white-space:pre-line}
+.news img{max-width:420px;width:100%;border-radius:4px;margin-bottom:12px}
+.news a{font-size:14px;color:var(--tinta)}
+@media(max-width:700px){.news li{grid-template-columns:1fr;gap:6px}}
 .rec-grid{display:grid;grid-template-columns:1fr 1.4fr;gap:56px;border-top:1.5px solid var(--tinta);padding-top:28px}
 .rec-col h3{font-family:var(--serif);font-weight:400;font-size:26px;margin-bottom:16px}
 .rec-col h4{font-size:11px;letter-spacing:.18em;text-transform:uppercase;font-weight:500;color:var(--hoja);margin:22px 0 6px}
@@ -245,6 +253,7 @@ h1 em,h2 em,h3 em{color:inherit!important}
       <li><a href="#investigacion">Proyectos</a></li>
       <li><a href="#equipo">Miembros</a></li>
       <li><a href="#publicaciones">Publicaciones</a></li>
+      <li hidden><a href="#noticias">Noticias</a></li>
       <li><a href="#recursos">Recursos</a></li>
       <li><a href="#arte">Arte</a></li>
     </ul>
@@ -410,6 +419,34 @@ h1 em,h2 em,h3 em{color:inherit!important}
     </ul>
   </div>
 </section>
+
+<section class="section" id="noticias" hidden style="padding-top:20px">
+  <div class="wrap">
+    <div class="sec-head"><h2>Noticias</h2><p></p></div>
+    <ul class="news" id="news-list"></ul>
+  </div>
+</section>
+
+<script>
+fetch('noticias.json',{cache:'no-store'}).then(r=>r.json()).then(items=>{
+  if(!Array.isArray(items)||!items.length) return;
+  items.sort((a,b)=>String(b.fecha).localeCompare(String(a.fecha)));
+  const ul=document.getElementById('news-list');
+  const fmt=f=>{const d=new Date(f+'T12:00:00');return isNaN(d)?f:d.toLocaleDateString('es-MX',{day:'numeric',month:'long',year:'numeric'})};
+  for(const n of items){
+    const li=document.createElement('li');
+    const fe=document.createElement('span');fe.className='fe';fe.textContent=fmt(n.fecha||'');
+    const bx=document.createElement('div');
+    if(n.imagen){const im=document.createElement('img');im.src=n.imagen;im.alt=n.titulo||'';im.loading='lazy';bx.appendChild(im)}
+    const h=document.createElement('h3');h.textContent=n.titulo||'';bx.appendChild(h);
+    if(n.texto){const p=document.createElement('p');p.textContent=n.texto;bx.appendChild(p)}
+    if(n.enlace){const a=document.createElement('a');a.href=n.enlace;a.textContent='Ver más →';bx.appendChild(a)}
+    li.append(fe,bx);ul.appendChild(li);
+  }
+  document.getElementById('noticias').hidden=false;
+  document.querySelectorAll('a[href="#noticias"]').forEach(a=>a.closest('li').hidden=false);
+}).catch(()=>{});
+</script>
 
 <section class="section" id="recursos" style="padding-top:20px">
   <div class="wrap">
