@@ -26,3 +26,7 @@ Cada noticia va entre llaves `{ }`, separadas por comas:
 - `fecha` en formato año-mes-día. Se ordenan solas, la más reciente arriba.
 - Las comillas son rectas (`"`), y no va coma después de la última noticia.
 - Para usar una foto, súbela a `sitio/assets/img/noticias/` y pon esa ruta en `imagen`.
+
+## Versión en inglés
+
+La página en inglés (`sitio/en/`) usa el mismo archivo. Si quieres que una noticia salga traducida, agrega `"titulo_en"` y `"texto_en"`; si no, se muestra en español.
