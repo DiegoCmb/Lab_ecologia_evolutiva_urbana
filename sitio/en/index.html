@@ -216,8 +216,8 @@ h1 em,h2 em,h3 em{color:inherit!important}
 .hero-side{display:flex;flex-direction:column;gap:22px;align-items:flex-start;padding-bottom:10px}
 .hero-side .hero-sub{margin:0}
 .brand{display:flex;align-items:center;gap:0}
-.inst-logo{display:flex;align-items:center;padding-right:18px;margin-right:18px;border-right:1px solid var(--concreto-2);height:46px}
-.inst-logo img{height:46px;width:auto}
+.inst-logo{display:flex;align-items:center;padding-right:18px;margin-right:18px;border-right:1px solid rgba(32,46,35,.2);height:58px}
+.inst-logo img{height:58px;width:auto;mix-blend-mode:multiply;image-rendering:-webkit-optimize-contrast}
 .ph-logo{display:grid;place-items:center;height:46px;min-width:46px;padding:0 8px;border:1px dashed var(--hoja);font-size:11px;font-weight:500;color:var(--hoja)}
 .lab-logo{display:flex;align-items:center;gap:12px;text-decoration:none}
 .lab-logo img{height:44px}
@@ -283,7 +283,9 @@ footer{background:var(--arena);color:var(--tinta)}
 @media(max-width:900px){.hero-tx{grid-template-columns:1fr!important}.news-box{contain:none;max-height:320px}}
 /* Menú: que no se parta en pantallas medianas */
 .nav ul a,.lab-logo span,.nav .cta,.lang{white-space:nowrap}
-@media(max-width:1280px){.nav ul{gap:16px;font-size:12.5px}.inst-logo{display:none}}
+.nav ul{margin-left:28px}
+@media(max-width:1500px){.nav ul{gap:16px;font-size:12.5px}}
+@media(max-width:1280px){.inst-logo{display:none}}
 @media(max-width:1100px){.nav ul{gap:12px;font-size:12px}.lab-logo span{display:none}}
 /* Líneas de trabajo */
 .mas-link{font-size:13px;color:var(--tinta);margin-top:auto}
