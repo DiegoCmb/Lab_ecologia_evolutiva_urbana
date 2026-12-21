@@ -342,6 +342,13 @@ header .wrap{max-width:1480px}
 @media(max-width:1500px){.nav ul{font-size:13.5px}}
 @media(max-width:1280px){.nav{height:84px}.lab-logo img{height:50px}.lab-logo span{font-size:14px}}
 @media(max-width:900px){.nav{height:72px}}
+/* Ventana de logos bajo el título */
+.hero-side{flex-direction:row!important;align-items:flex-end!important;justify-content:space-between;gap:32px;width:100%}
+.hero-side-tx{display:flex;flex-direction:column;gap:22px;align-items:flex-start}
+.logo-ventana{position:relative;width:230px;height:180px;background:var(--salvia);border:1px solid var(--salvia-2);flex-shrink:0;margin-right:clamp(0px,6vw,120px)}
+.logo-ventana img{position:absolute;inset:18px;width:calc(100% - 36px);height:calc(100% - 36px);object-fit:contain;opacity:0;transition:opacity .9s;mix-blend-mode:multiply}
+.logo-ventana img.on{opacity:1}
+@media(max-width:700px){.logo-ventana{width:120px;height:110px;margin-right:0}}
 </style>
 </head>
 <body>
@@ -375,8 +382,11 @@ header .wrap{max-width:1480px}
     <div class="hero-izq">
     <h1>Laboratorio de Ecología Evolutiva Urbana</h1>
     <div class="hero-side">
+      <div class="hero-side-tx">
       <p class="hero-sub">Instituto de Ecología, Unidad Mérida.<br>UNAM</p>
       <div class="btns"><a class="btn solid" href="#investigacion">Proyectos →</a></div>
+      </div>
+      <div class="logo-ventana" aria-hidden="true"><img src="assets/logos/iconos/01_icono_multiespecifico.svg" alt="" class="on"><img src="assets/logos/iconos/03_icono_ruderales.svg" alt=""><img src="assets/logos/iconos/04_icono_raices_nodulos.svg" alt=""><img src="assets/logos/iconos/05_icono_flor_minimalista.svg" alt=""><img src="assets/logos/iconos/06_icono_herbivoria.svg" alt=""><img src="assets/logos/iconos/07_icono_adn_hojas.svg" alt=""><img src="assets/logos/iconos/02_icono_azotea_verde.svg" alt=""><img src="assets/logos/iconos/09_icono_mapa_ciudad.svg" alt=""><img src="assets/logos/iconos/08_icono_original_brote.svg" alt=""></div>
     </div>
     </div>
     <aside class="news-box" id="noticias" hidden>
@@ -741,6 +751,11 @@ fetch('noticias.json',{cache:'no-store'}).then(r=>r.json()).then(items=>{
   }
   window.addEventListener('hashchange',route); route();
 })();
+</script>
+<script>
+(function(){var w=document.querySelector('.logo-ventana');if(!w)return;var im=w.querySelectorAll('img'),i=0;
+if(window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+setInterval(function(){im[i].classList.remove('on');i=(i+1)%im.length;im[i].classList.add('on')},2600);})();
 </script>
 </body>
 </html>
