@@ -346,7 +346,8 @@ header .wrap{max-width:1480px}
 .hero-side{flex-direction:row!important;align-items:flex-end!important;justify-content:space-between;gap:32px;width:100%}
 .hero-side-tx{display:flex;flex-direction:column;gap:22px;align-items:flex-start}
 .logo-ventana{position:relative;width:300px;height:230px;background:transparent;border:0;flex-shrink:0;margin-right:clamp(0px,6vw,120px);transform:translateY(-60px)}
-.logo-ventana img{position:absolute;inset:18px;width:calc(100% - 36px);height:calc(100% - 36px);object-fit:contain;opacity:0;transition:opacity .9s;mix-blend-mode:multiply}
+.logo-ventana img{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);max-width:none;opacity:0;transition:opacity .9s;mix-blend-mode:multiply}
+@media(max-width:700px){.logo-ventana img{scale:.5}}
 .logo-ventana img.on{opacity:1}
 @media(max-width:700px){.logo-ventana{width:120px;height:110px;margin-right:0;transform:none}}
 </style>
@@ -386,7 +387,7 @@ header .wrap{max-width:1480px}
       <p class="hero-sub">Institute of Ecology, Mérida Unit.<br>UNAM</p>
       <div class="btns"><a class="btn solid" href="#investigacion">Projects →</a></div>
       </div>
-      <div class="logo-ventana" aria-hidden="true"><img src="../assets/logos/iconos/01_icono_multiespecifico.svg" alt="" class="on"><img src="../assets/logos/iconos/03_icono_ruderales.svg" alt=""><img src="../assets/logos/iconos/04_icono_raices_nodulos.svg" alt=""><img src="../assets/logos/iconos/05_icono_flor_minimalista.svg" alt=""><img src="../assets/logos/iconos/06_icono_herbivoria.svg" alt=""><img src="../assets/logos/iconos/07_icono_adn_hojas.svg" alt=""><img src="../assets/logos/iconos/02_icono_azotea_verde.svg" alt=""><img src="../assets/logos/iconos/09_icono_mapa_ciudad.svg" alt=""><img src="../assets/logos/iconos/08_icono_original_brote.svg" alt=""></div>
+      <div class="logo-ventana" aria-hidden="true"><img src="../assets/logos/iconos/01_icono_multiespecifico.svg" alt="" style="width:163px;height:230px" class="on"><img src="../assets/logos/iconos/03_icono_ruderales.svg" alt="" style="width:300px;height:182px"><img src="../assets/logos/iconos/04_icono_raices_nodulos.svg" alt="" style="width:167px;height:230px"><img src="../assets/logos/iconos/05_icono_flor_minimalista.svg" alt="" style="width:162px;height:230px"><img src="../assets/logos/iconos/06_icono_herbivoria.svg" alt="" style="width:237px;height:230px"><img src="../assets/logos/iconos/07_icono_adn_hojas.svg" alt="" style="width:232px;height:230px"><img src="../assets/logos/iconos/02_icono_azotea_verde.svg" alt="" style="width:199px;height:230px"><img src="../assets/logos/iconos/08_icono_original_brote.svg" alt="" style="width:232px;height:230px"></div>
     </div>
     </div>
     <aside class="news-box" id="noticias" hidden>
