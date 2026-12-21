@@ -203,9 +203,7 @@ footer{background:var(--tinta);color:var(--concreto);padding:72px 0 36px}
 .hero{padding:0}
 .hero-foto{position:relative;max-width:1240px;margin:28px auto 0;padding:0 32px}
 .hero-foto img{width:100%;aspect-ratio:21/8;object-fit:cover;object-position:center 45%;display:block;border-radius:4px}
-.hero-foto .marco{background:#E1EBD5;border:1.5px solid #8DA86D;padding:14px;border-radius:6px}
-.hero-foto .marco img{border-radius:2px}
-@media(max-width:700px){.hero-foto .marco{padding:8px}}
+
 @media(max-width:700px){.hero-foto{padding:0 16px;margin-top:16px}.hero-foto img{aspect-ratio:4/3}}
 .hero-foto figcaption{position:absolute;right:62px;bottom:28px;color:#fff;font-family:var(--serif);font-size:15px;text-shadow:0 1px 6px rgba(0,0,0,.45)}
 .hero-tx{display:grid;grid-template-columns:1.1fr 1fr;gap:56px;padding-top:56px;padding-bottom:24px;align-items:start;border-bottom:1px solid var(--concreto-2)}
@@ -243,6 +241,28 @@ h1 em,h2 em,h3 em{color:inherit!important}
   .foot{grid-template-columns:1fr 1fr}
   .tag{left:12px}
   .nota{display:none}
+}
+
+/* Paleta y marialuisas del sitio de Wix: salvia #E1EBD5, arena #C6B69C, tarjeta #FAFAFA, márgenes de 80px */
+:root{--salvia:#E1EBD5;--salvia-2:#8DA86D;--salvia-3:#5E6E4B;--arena:#C6B69C;--tarjeta:#FAFAFA}
+.hero-foto{max-width:none;margin:0;padding:64px 0 72px;background:var(--salvia)}
+.hero-foto .marco{width:calc(100% - 160px);max-width:1206px;margin:0 auto}
+.hero-foto img{border-radius:0}
+.hero-foto figcaption{right:calc((100% - min(1206px, 100% - 160px))/2 + 18px);bottom:86px}
+#lab{background:var(--salvia);padding:100px 0}
+#lab>.wrap{background:var(--tarjeta);max-width:1206px;width:calc(100% - 160px);padding:64px 64px 72px}
+.eesu{border-color:var(--salvia-2)}
+footer{background:var(--arena);color:var(--tinta)}
+.foot img{filter:none}
+.foot h5{color:var(--salvia-3)}
+.legal,.inst{border-top-color:rgba(32,46,35,.2)}
+.inst img{filter:brightness(0);opacity:.8}
+@media(max-width:900px){
+  .hero-foto{padding:24px 0 32px}
+  .hero-foto .marco{width:calc(100% - 32px)}
+  .hero-foto figcaption{right:34px;bottom:44px}
+  #lab{padding:40px 0}
+  #lab>.wrap{width:calc(100% - 32px);padding:32px 22px}
 }
 </style>
 </head>
