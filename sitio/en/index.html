@@ -203,8 +203,11 @@ footer{background:var(--tinta);color:var(--concreto);padding:72px 0 36px}
 .hero{padding:0}
 .hero-foto{position:relative;max-width:1240px;margin:28px auto 0;padding:0 32px}
 .hero-foto img{width:100%;aspect-ratio:21/8;object-fit:cover;object-position:center 45%;display:block;border-radius:4px}
+.hero-foto .marco{background:#E1EBD5;border:1.5px solid #8DA86D;padding:14px;border-radius:6px}
+.hero-foto .marco img{border-radius:2px}
+@media(max-width:700px){.hero-foto .marco{padding:8px}}
 @media(max-width:700px){.hero-foto{padding:0 16px;margin-top:16px}.hero-foto img{aspect-ratio:4/3}}
-.hero-foto figcaption{position:absolute;right:50px;bottom:14px;color:#fff;font-family:var(--serif);font-size:15px;text-shadow:0 1px 6px rgba(0,0,0,.45)}
+.hero-foto figcaption{position:absolute;right:62px;bottom:28px;color:#fff;font-family:var(--serif);font-size:15px;text-shadow:0 1px 6px rgba(0,0,0,.45)}
 .hero-tx{display:grid;grid-template-columns:1.1fr 1fr;gap:56px;padding-top:56px;padding-bottom:24px;align-items:start;border-bottom:1px solid var(--concreto-2)}
 .hero-tx h1 em{color:inherit}
 .hero-sub{margin-top:18px;font-size:15px;color:var(--hoja)}
@@ -267,7 +270,7 @@ h1 em,h2 em,h3 em{color:inherit!important}
 
 <section class="hero">
   <figure class="hero-foto">
-    <img src="../assets/img/inicio/ruellia-banqueta.webp" alt="Ruellia nudiflora growing on a sidewalk">
+    <div class="marco"><img src="../assets/img/inicio/ruellia-banqueta.webp" alt="Ruellia nudiflora growing on a sidewalk"></div>
     <figcaption><i>Ruellia nudiflora</i></figcaption>
   </figure>
   <div class="wrap hero-tx">
