@@ -1,0 +1,67 @@
+[
+  {
+    "titulo": "Catálogo digital Árboles y otras plantas para uso urbano en la península de Yucatán",
+    "titulo_en": "Digital catalogue of trees and other plants for urban use in the Yucatán Peninsula",
+    "texto": "Primer autor y responsable técnico del catálogo.",
+    "texto_en": "First author and technical lead of the catalogue.",
+    "logo": "assets/logos/afiliaciones/catalogo-arboles.png",
+    "enlace": "https://plantasurbanasyucatan.org/",
+    "en_desarrollo": false,
+    "colaboradores": []
+  },
+  {
+    "titulo": "Asociación Mexicana de Arboricultura – Delegación Yucatán",
+    "titulo_en": "Mexican Arboriculture Association – Yucatán Chapter",
+    "texto": "Socio Fundador y Tesorero de la AMA-delegación Yucatán.",
+    "texto_en": "Founding member and Treasurer of AMA-Yucatán.",
+    "logo": "assets/logos/afiliaciones/ama-yucatan.png",
+    "enlace": "https://www.ama-yucatan.mx/",
+    "en_desarrollo": false,
+    "colaboradores": []
+  },
+  {
+    "titulo": "Plan Municipal de Infraestructura Verde de Mérida",
+    "titulo_en": "Mérida Municipal Green Infrastructure Plan",
+    "texto": "Integrante del Comité Técnico de Infraestructura Verde 2024–2027 y participante como asesor en el Plan Municipal de Infraestructura Verde.",
+    "texto_en": "Member of the Green Infrastructure Technical Committee 2024–2027 and advisor to the Municipal Green Infrastructure Plan.",
+    "logo": "",
+    "enlace": "https://www.merida.gob.mx/copladem/content/documents/programas/2024-2027/PMIV_2427.pdf",
+    "en_desarrollo": false,
+    "colaboradores": []
+  },
+  {
+    "titulo": "IA local y colaborativa",
+    "titulo_en": "Local and collaborative AI",
+    "texto": "Proyecto de IA local y colaborativa.",
+    "texto_en": "Local and collaborative AI project.",
+    "logo": "",
+    "enlace": "",
+    "en_desarrollo": false,
+    "colaboradores": [
+      {
+        "nombre": "Lab-Demoss, IIMAS, UNAM",
+        "enlace": "https://labdemoss.c3.unam.mx/"
+      }
+    ]
+  },
+  {
+    "titulo": "Azoteas Verdes Mínimas",
+    "titulo_en": "Minimal Green Roofs",
+    "texto": "Azoteas verdes mínimas usando plantas espontáneas.",
+    "texto_en": "Minimal green roofs using spontaneous plants.",
+    "logo": "assets/logos/iconos/02_icono_azotea_verde.svg",
+    "enlace": "",
+    "en_desarrollo": true,
+    "colaboradores": []
+  },
+  {
+    "titulo": "Estaciones meteorológicas en Mérida",
+    "titulo_en": "Weather stations in Mérida",
+    "texto": "La próxima instalación de 44 estaciones meteorológicas en Mérida.",
+    "texto_en": "The upcoming installation of 44 weather stations in Mérida.",
+    "logo": "",
+    "enlace": "",
+    "en_desarrollo": true,
+    "colaboradores": []
+  }
+]

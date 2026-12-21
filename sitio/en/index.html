@@ -308,6 +308,10 @@ footer{background:var(--arena);color:var(--tinta)}
 .para-card a{font-size:13px;color:var(--tinta);margin-top:auto}
 .tag-dev{align-self:flex-start;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;background:var(--salvia);color:var(--salvia-3);padding:3px 8px;border-radius:999px}
 @media(max-width:900px){.linea{padding:24px 20px}.linea-grid{grid-template-columns:1fr;gap:20px}}
+.para-col{margin-top:4px}
+.para-col .mini-h{display:block;margin-bottom:4px;font-size:10px}
+.para-col ul{list-style:none;font-size:13px;line-height:1.5}
+.para-card .para-link{margin-top:auto}
 </style>
 </head>
 <body>
@@ -460,17 +464,31 @@ footer{background:var(--arena);color:var(--tinta)}
     </div>
     <div class="linea" id="linea-para">
       <h3>Ecology <em>FOR</em> the City</h3>
-      <div class="para-grid">
-        <div class="para-card"><div class="para-logo"><img src="../assets/logos/afiliaciones/catalogo-arboles.png" alt=""></div><h4>Digital catalogue of trees and other plants for urban use in the Yucatán Peninsula</h4><p>First author and technical lead of the catalogue.</p><a href="https://plantasurbanasyucatan.org/">Visit site →</a></div>
-        <div class="para-card"><div class="para-logo"><img src="../assets/logos/afiliaciones/ama-yucatan.png" alt=""></div><h4>Mexican Arboriculture Association – Yucatán Chapter</h4><p>Founding member and Treasurer of AMA-Yucatán.</p><a href="https://www.ama-yucatan.mx/">Visit site →</a></div>
-        <div class="para-card"><div class="para-logo"><span class="para-ph"></span></div><h4>Mérida Municipal Green Infrastructure Plan</h4><p>Member of the Green Infrastructure Technical Committee 2024–2027 and advisor to the Municipal Green Infrastructure Plan.</p><a href="https://www.merida.gob.mx/copladem/content/documents/programas/2024-2027/PMIV_2427.pdf">View the plan (PDF) →</a></div>
-        <div class="para-card"><div class="para-logo"><img src="../assets/logos/iconos/02_icono_azotea_verde.svg" alt=""></div><span class="tag-dev">In development</span><h4>Minimal Green Roofs</h4><p>Minimal green roofs using spontaneous plants.</p></div>
-        <div class="para-card"><div class="para-logo"><span class="para-ph"></span></div><span class="tag-dev">In development</span><h4>Weather stations in Mérida</h4><p>The upcoming installation of 44 weather stations in Mérida.</p></div>
-        <div class="para-card"><div class="para-logo"><span class="para-ph"></span></div><h4>Local and collaborative AI</h4><p>Local and collaborative AI project, together with Lab-Demoss at IIMAS, UNAM.</p><a href="https://labdemoss.c3.unam.mx/">Visit Lab-Demoss →</a></div>
-      </div>
+      <div class="para-grid" id="para-grid"></div>
     </div>
   </div>
 </section>
+<script>
+fetch('../proyectos-para.json',{cache:'no-store'}).then(r=>r.json()).then(items=>{
+  const g=document.getElementById('para-grid'), E=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+  for(const p of items){
+    const c=E('div','para-card'), lg=E('div','para-logo');
+    if(p.logo){const im=E('img');im.src=/^https?:/.test(p.logo)?p.logo:'../'+p.logo;im.alt='';lg.appendChild(im)} else lg.appendChild(E('span','para-ph'));
+    c.appendChild(lg);
+    if(p.en_desarrollo) c.appendChild(E('span','tag-dev','In development'));
+    c.appendChild(E('h4',null,p['titulo_en']||p.titulo));
+    const tx=p['texto_en']||p.texto; if(tx) c.appendChild(E('p',null,tx));
+    if(p.colaboradores&&p.colaboradores.length){
+      const d=E('div','para-col'); d.appendChild(E('span','mini-h','In collaboration with'));
+      const ul=E('ul');
+      for(const k of p.colaboradores){const li=E('li');if(k.enlace){const a=E('a',null,k.nombre);a.href=k.enlace;li.appendChild(a)}else li.textContent=k.nombre;ul.appendChild(li)}
+      d.appendChild(ul); c.appendChild(d);
+    }
+    if(p.enlace){const a=E('a','para-link','Visit →');a.href=p.enlace;c.appendChild(a)}
+    g.appendChild(c);
+  }
+}).catch(()=>{});
+</script>
 
 <section class="section" id="equipo">
   <div class="wrap">

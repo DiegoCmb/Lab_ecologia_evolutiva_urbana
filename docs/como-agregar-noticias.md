@@ -30,3 +30,26 @@ Cada noticia va entre llaves `{ }`, separadas por comas:
 ## Versión en inglés
 
 La página en inglés (`sitio/en/`) usa el mismo archivo. Si quieres que una noticia salga traducida, agrega `"titulo_en"` y `"texto_en"`; si no, se muestra en español.
+
+# Cómo editar los proyectos de Ecología PARA la Ciudad
+
+Las tarjetas salen de `sitio/proyectos-para.json` (se edita igual que las noticias, desde GitHub en el navegador). Cada proyecto:
+
+```json
+{
+  "titulo": "Nombre del proyecto",
+  "titulo_en": "Project name",
+  "texto": "Unas líneas sobre el proyecto.",
+  "texto_en": "A few lines in English.",
+  "logo": "assets/logos/afiliaciones/archivo.png",
+  "enlace": "https://sitio-del-proyecto",
+  "en_desarrollo": false,
+  "colaboradores": [
+    { "nombre": "Nombre o laboratorio", "enlace": "https://..." }
+  ]
+}
+```
+
+- `logo`, `enlace` y `colaboradores` son opcionales (pon `""` o `[]` si no hay).
+- `"en_desarrollo": true` muestra la etiqueta "En desarrollo".
+- Las tarjetas aparecen en el orden del archivo.
