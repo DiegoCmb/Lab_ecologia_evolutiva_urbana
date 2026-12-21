@@ -252,7 +252,7 @@ h1 em,h2 em,h3 em{color:inherit!important}
 #lab{background:var(--salvia);padding:100px 0}
 #lab>.wrap{background:var(--tarjeta);max-width:1206px;width:calc(100% - 160px);padding:64px 64px 72px}
 .eesu{border-color:var(--salvia-2)}
-header{background:rgba(198,182,156,.96);border-bottom-color:rgba(32,46,35,.15)}
+header{background:var(--arena);backdrop-filter:none;-webkit-backdrop-filter:none;border-bottom-color:rgba(32,46,35,.15)}
 .nav ul a:hover{border-color:var(--tinta)}
 footer{background:var(--arena);color:var(--tinta)}
 .foot img{filter:none}
@@ -331,6 +331,17 @@ body.vista-linea>section:not(#lineas),body.vista-linea .hero{display:none}
 .linea-otras .mini-h{display:inline;margin-right:8px}
 .linea-otras a{color:var(--tinta)}
 @media(max-width:900px){.linea-txt{grid-template-columns:1fr;gap:18px}.linea-ic{height:64px}}
+/* Barra superior con más presencia */
+.nav{height:100px}
+header .wrap{max-width:1480px}
+.brand{flex-shrink:0}
+.inst-logo,.inst-logo img{height:76px}
+.lab-logo img{height:60px}
+.lab-logo span{font-size:16px;line-height:1.25}
+.nav ul{font-size:14.5px}
+@media(max-width:1500px){.nav ul{font-size:13.5px}}
+@media(max-width:1280px){.nav{height:84px}.lab-logo img{height:50px}.lab-logo span{font-size:14px}}
+@media(max-width:900px){.nav{height:72px}}
 </style>
 </head>
 <body>
