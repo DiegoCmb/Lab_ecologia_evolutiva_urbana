@@ -267,26 +267,20 @@ footer{background:var(--arena);color:var(--tinta)}
   #lab>.wrap{width:calc(100% - 32px);padding:32px 22px}
 }
 
-/* Noticias: barra lateral desde debajo del título hasta el final */
-.hero-izq{display:contents}
-.con-noticias{display:grid;grid-template-columns:minmax(0,1fr) 300px;align-items:stretch}
-.news-col{background:var(--salvia);border-left:1px solid var(--salvia-2)}
-.news-box{position:sticky;top:74px;max-height:calc(100vh - 74px);overflow-y:auto;padding:28px 24px}
+/* Noticias en columna junto al título */
+.hero-tx{grid-template-columns:1fr 340px!important;align-items:stretch!important}
+.hero-izq{display:flex;flex-direction:column;gap:36px;justify-content:space-between}
+.news-box{background:var(--salvia);border:1px solid var(--salvia-2);padding:20px 22px;align-self:stretch;contain:size;display:flex;flex-direction:column;min-height:260px}
+.news-box .news{flex:1;min-height:0;overflow-y:auto}
 .news-box h2{font-size:12px;letter-spacing:.18em;text-transform:uppercase;font-weight:500;color:var(--salvia-3);margin-bottom:10px}
 .news-box .news{border-top:1px solid var(--salvia-2)}
-.news-box .news li{display:block;padding:14px 0;border-bottom:1px solid rgba(141,168,109,.45)}
+.news-box .news li{display:block;padding:12px 0;border-bottom:1px solid rgba(141,168,109,.45)}
 .news-box .fe{display:block;font-size:11px;color:var(--salvia-3);margin-bottom:2px}
 .news-box h3{font-family:var(--sans);font-size:13.5px;font-weight:500;line-height:1.35;margin-bottom:4px}
 .news-box p{font-size:12.5px;line-height:1.5}
 .news-box img{max-width:100%;margin:6px 0}
 .news-box a{font-size:12px}
-#lab>.wrap{width:calc(100% - 120px)}
-@media(max-width:900px){
-  .con-noticias{grid-template-columns:1fr}
-  .news-col{order:-1;border-left:0;border-bottom:1px solid var(--salvia-2)}
-  .news-box{position:static;max-height:300px}
-  #lab>.wrap{width:calc(100% - 32px)}
-}
+@media(max-width:900px){.hero-tx{grid-template-columns:1fr!important}.news-box{contain:none;max-height:320px}}
 /* Menú: que no se parta en pantallas medianas */
 .nav ul a,.lab-logo span,.nav .cta,.lang{white-space:nowrap}
 @media(max-width:1280px){.nav ul{gap:16px;font-size:12.5px}.inst-logo{display:none}}
@@ -328,11 +322,13 @@ footer{background:var(--arena);color:var(--tinta)}
       <div class="btns"><a class="btn solid" href="#investigacion">Projects →</a></div>
     </div>
     </div>
+    <aside class="news-box" id="noticias" hidden>
+      <h2>News</h2>
+      <ul class="news" id="news-list"></ul>
+    </aside>
   </div>
 </section>
 
-<div class="con-noticias">
-<main class="contenido">
 <section class="section" id="lab">
   <div class="wrap">
     <div class="sec-head">
@@ -571,14 +567,6 @@ fetch('../noticias.json',{cache:'no-store'}).then(r=>r.json()).then(items=>{
     </div>
   </div>
 </section>
-</main>
-  <aside class="news-col" id="noticias" hidden>
-    <div class="news-box">
-      <h2>News</h2>
-      <ul class="news" id="news-list"></ul>
-    </div>
-  </aside>
-</div>
 
 <footer>
   <div class="wrap">
