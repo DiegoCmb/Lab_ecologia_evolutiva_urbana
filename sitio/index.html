@@ -349,6 +349,20 @@ header .wrap{max-width:1480px}
 .logo-ventana img{position:absolute;max-width:none;opacity:0;transition:opacity .9s;mix-blend-mode:multiply}
 .logo-ventana img.on{opacity:1}
 @media(max-width:700px){.logo-ventana{display:none}}
+/* Menú de celular */
+.menu-btn{display:none;width:42px;height:42px;border:1px solid var(--tinta);border-radius:50%;background:none;cursor:pointer;flex-direction:column;align-items:center;justify-content:center;gap:4px;padding:0}
+.menu-btn i{display:block;width:16px;height:1.5px;background:var(--tinta);transition:transform .2s,opacity .2s}
+header.abierto .menu-btn i:nth-child(1){transform:translateY(5.5px) rotate(45deg)}
+header.abierto .menu-btn i:nth-child(2){opacity:0}
+header.abierto .menu-btn i:nth-child(3){transform:translateY(-5.5px) rotate(-45deg)}
+@media(max-width:900px){
+  .menu-btn{display:flex}
+  .nav-r{gap:8px}
+  header.abierto .nav ul{display:flex;flex-direction:column;gap:0;position:absolute;left:0;right:0;top:100%;background:var(--arena);border-bottom:1px solid rgba(32,46,35,.15);padding:6px 24px 14px;margin:0;font-size:16px;box-shadow:0 10px 20px rgba(0,0,0,.08)}
+  header.abierto .nav ul li a{display:block;padding:12px 0;border-bottom:1px solid rgba(32,46,35,.12)}
+  header.abierto .nav ul li:last-child a{border-bottom:0}
+}
+@media(max-width:420px){.nav .cta{padding:10px 14px;font-size:12.5px}}
 </style>
 </head>
 <body>
@@ -369,7 +383,7 @@ header .wrap{max-width:1480px}
       <li><a href="#recursos">Recursos</a></li>
       <li><a href="#arte">Arte</a></li>
     </ul>
-    <div class="nav-r"><a class="lang" href="en/" hreflang="en" lang="en" title="English version">EN</a><a class="cta" href="#contacto">Contacto</a></div>
+    <div class="nav-r"><button class="menu-btn" type="button" aria-label="Menú" aria-expanded="false"><i></i><i></i><i></i></button><a class="lang" href="en/" hreflang="en" lang="en" title="English version">EN</a><a class="cta" href="#contacto">Contacto</a></div>
   </div>
 </header>
 
@@ -757,6 +771,11 @@ fetch('noticias.json',{cache:'no-store'}).then(r=>r.json()).then(items=>{
 var prev=+(localStorage.getItem('leeu-logo')||-1),i;do{i=Math.floor(Math.random()*im.length)}while(im.length>1&&i===prev);
 try{localStorage.setItem('leeu-logo',i)}catch(e){}
 im.forEach(function(x){x.classList.remove('on')});im[i].classList.add('on');})();
+</script>
+<script>
+(function(){var h=document.querySelector('header'),b=h&&h.querySelector('.menu-btn');if(!b)return;
+b.addEventListener('click',function(){var o=h.classList.toggle('abierto');b.setAttribute('aria-expanded',o)});
+h.querySelectorAll('.nav ul a').forEach(function(a){a.addEventListener('click',function(){h.classList.remove('abierto');b.setAttribute('aria-expanded','false')})});})();
 </script>
 </body>
 </html>
