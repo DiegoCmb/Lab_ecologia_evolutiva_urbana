@@ -753,9 +753,10 @@ fetch('noticias.json',{cache:'no-store'}).then(r=>r.json()).then(items=>{
 })();
 </script>
 <script>
-(function(){var w=document.querySelector('.logo-ventana');if(!w)return;var im=w.querySelectorAll('img'),i=0;
-if(window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
-setInterval(function(){im[i].classList.remove('on');i=(i+1)%im.length;im[i].classList.add('on')},2600);})();
+(function(){var w=document.querySelector('.logo-ventana');if(!w)return;var im=w.querySelectorAll('img');
+var prev=+(localStorage.getItem('leeu-logo')||-1),i;do{i=Math.floor(Math.random()*im.length)}while(im.length>1&&i===prev);
+try{localStorage.setItem('leeu-logo',i)}catch(e){}
+im.forEach(function(x){x.classList.remove('on')});im[i].classList.add('on');})();
 </script>
 </body>
 </html>
