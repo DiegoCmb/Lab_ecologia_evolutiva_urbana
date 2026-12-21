@@ -266,6 +266,20 @@ footer{background:var(--arena);color:var(--tinta)}
   #lab{padding:40px 0}
   #lab>.wrap{width:calc(100% - 32px);padding:32px 22px}
 }
+
+/* Noticias en columna junto al título */
+.hero-tx{grid-template-columns:1fr 340px!important;align-items:stretch!important}
+.hero-izq{display:flex;flex-direction:column;gap:36px;justify-content:space-between}
+.news-box{background:var(--salvia);border:1px solid var(--salvia-2);padding:20px 22px;max-height:440px;overflow-y:auto;align-self:start}
+.news-box h2{font-size:12px;letter-spacing:.18em;text-transform:uppercase;font-weight:500;color:var(--salvia-3);margin-bottom:10px}
+.news-box .news{border-top:1px solid var(--salvia-2)}
+.news-box .news li{display:block;padding:12px 0;border-bottom:1px solid rgba(141,168,109,.45)}
+.news-box .fe{display:block;font-size:11px;color:var(--salvia-3);margin-bottom:2px}
+.news-box h3{font-family:var(--sans);font-size:13.5px;font-weight:500;line-height:1.35;margin-bottom:4px}
+.news-box p{font-size:12.5px;line-height:1.5}
+.news-box img{max-width:100%;margin:6px 0}
+.news-box a{font-size:12px}
+@media(max-width:900px){.hero-tx{grid-template-columns:1fr!important}.news-box{max-height:320px}}
 </style>
 </head>
 <body>
@@ -296,11 +310,17 @@ footer{background:var(--arena);color:var(--tinta)}
     <figcaption><i>Ruellia nudiflora</i></figcaption>
   </figure>
   <div class="wrap hero-tx">
+    <div class="hero-izq">
     <h1>Laboratorio de Ecología Evolutiva Urbana</h1>
     <div class="hero-side">
       <p class="hero-sub">Instituto de Ecología, Unidad Mérida.<br>UNAM</p>
       <div class="btns"><a class="btn solid" href="#investigacion">Proyectos →</a></div>
     </div>
+    </div>
+    <aside class="news-box" id="noticias" hidden>
+      <h2>Noticias</h2>
+      <ul class="news" id="news-list"></ul>
+    </aside>
   </div>
 </section>
 
@@ -449,13 +469,6 @@ footer{background:var(--arena);color:var(--tinta)}
   </div>
 </section>
 
-<section class="section" id="noticias" hidden style="padding-top:20px">
-  <div class="wrap">
-    <div class="sec-head"><h2>Noticias</h2><p></p></div>
-    <ul class="news" id="news-list"></ul>
-  </div>
-</section>
-
 <script>
 fetch('noticias.json',{cache:'no-store'}).then(r=>r.json()).then(items=>{
   if(!Array.isArray(items)||!items.length) return;
@@ -470,7 +483,7 @@ fetch('noticias.json',{cache:'no-store'}).then(r=>r.json()).then(items=>{
     const h=document.createElement('h3');h.textContent=n.titulo||'';bx.appendChild(h);
     if(n.texto){const p=document.createElement('p');p.textContent=n.texto;bx.appendChild(p)}
     if(n.enlace){const a=document.createElement('a');a.href=n.enlace;a.textContent='Ver más →';bx.appendChild(a)}
-    li.append(fe,bx);ul.appendChild(li);
+    bx.prepend(fe);li.append(bx);ul.appendChild(li);
   }
   document.getElementById('noticias').hidden=false;
   document.querySelectorAll('a[href="#noticias"]').forEach(a=>a.closest('li').hidden=false);
