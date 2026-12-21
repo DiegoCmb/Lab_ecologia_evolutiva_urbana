@@ -118,6 +118,14 @@ header{position:sticky;top:0;z-index:50;background:rgba(232,229,222,.88);backdro
 .person span{font-size:12.5px;color:var(--hoja)}
 
 /* PUBLICACIONES */
+.rec-grid{display:grid;grid-template-columns:1fr 1.4fr;gap:56px;border-top:1.5px solid var(--tinta);padding-top:28px}
+.rec-col h3{font-family:var(--serif);font-weight:400;font-size:26px;margin-bottom:16px}
+.rec-col h4{font-size:11px;letter-spacing:.18em;text-transform:uppercase;font-weight:500;color:var(--hoja);margin:22px 0 6px}
+.rec{list-style:none}
+.rec li{padding:10px 0;border-bottom:1px solid var(--concreto-2);font-size:15px}
+.rec li span{display:block;font-size:12.5px;color:var(--hoja);margin-top:2px}
+.rec a{color:var(--tinta);text-underline-offset:3px}
+@media(max-width:900px){.rec-grid{grid-template-columns:1fr;gap:24px}}
 .pubs{list-style:none;border-top:1.5px solid var(--tinta)}
 .pubs li{display:grid;grid-template-columns:110px 1fr 180px 30px;gap:24px;padding:22px 0;border-bottom:1px solid var(--concreto-2);align-items:baseline}
 .pubs .yr{font-family:var(--serif);font-size:22px}
@@ -237,6 +245,7 @@ h1 em,h2 em,h3 em{color:inherit!important}
       <li><a href="#investigacion">Proyectos</a></li>
       <li><a href="#equipo">Miembros</a></li>
       <li><a href="#publicaciones">Publicaciones</a></li>
+      <li><a href="#recursos">Recursos</a></li>
       <li><a href="#arte">Arte</a></li>
     </ul>
     <a class="cta" href="#contacto">Contacto</a>
@@ -401,6 +410,56 @@ h1 em,h2 em,h3 em{color:inherit!important}
   </div>
 </section>
 
+<section class="section" id="recursos" style="padding-top:20px">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Recursos</h2>
+      <p></p>
+    </div>
+    <div class="rec-grid">
+      <div class="rec-col">
+        <h3>Enlaces importantes</h3>
+        <ul class="rec">
+          <li><a href="http://www.iecologia.unam.mx/">Instituto de Ecología, UNAM</a></li>
+          <li><a href="https://pcbiol.posgrado.unam.mx/">Posgrado en Ciencias Biológicas, UNAM</a></li>
+          <li><a href="https://www.scme.mx/">Sociedad Científica Mexicana de Ecología (SCME)</a></li>
+          <li><a href="https://www.eesu.mx/">Ecología y Evolución en Sistemas Urbanos (EESU)</a></li>
+          <li><a href="https://plantasurbanasyucatan.org/">Catálogo digital Árboles y otras plantas para uso urbano en la península de Yucatán</a></li>
+          <li><a href="https://www.ama-yucatan.mx/">Asociación Mexicana de Arboricultura, Delegación Yucatán</a></li>
+          <li><a href="https://www.regionalconservation.org/">The Institute for Regional Conservation (IRC)</a></li>
+          <li><a href="https://secihti.mx/">SECIHTI</a></li>
+        </ul>
+      </div>
+      <div class="rec-col">
+        <h3>Para estudiantes</h3>
+        <h4>Escribir un artículo</h4>
+        <ul class="rec">
+          <li><a href="https://doi.org/10.1371/journal.pcbi.1005619">Ten simple rules for structuring papers</a><span>Mensh &amp; Kording (2017)</span></li>
+          <li><a href="https://doi.org/10.1371/journal.pcbi.1003453">Ten simple rules for writing research papers</a><span>Zhang (2014)</span></li>
+          <li><a href="https://doi.org/10.1371/journal.pcbi.0010057">Ten simple rules for getting published</a><span>Bourne (2005)</span></li>
+          <li><a href="https://doi.org/10.1371/journal.pcbi.1005730">Ten simple rules for writing a response to reviewers</a><span>Noble (2017)</span></li>
+          <li><a href="https://doi.org/10.1371/journal.pcbi.0020110">Ten simple rules for reviewers</a><span>Bourne &amp; Korngreen (2006)</span></li>
+        </ul>
+        <h4>Colaborar</h4>
+        <ul class="rec">
+          <li><a href="https://doi.org/10.1371/journal.pcbi.0030044">Ten simple rules for a successful collaboration</a><span>Vicens &amp; Bourne (2007)</span></li>
+        </ul>
+        <h4>Congresos</h4>
+        <ul class="rec">
+          <li><a href="https://doi.org/10.1371/journal.pcbi.1009133">Ten simple rules for attending your first conference</a><span>Leininger et al. (2021)</span></li>
+          <li><a href="https://doi.org/10.1371/journal.pcbi.0030102">Ten simple rules for a good poster presentation</a><span>Erren &amp; Bourne (2007)</span></li>
+          <li><a href="https://doi.org/10.1371/journal.pcbi.0030077">Ten simple rules for making good oral presentations</a><span>Bourne (2007)</span></li>
+        </ul>
+        <h4>Posgrado</h4>
+        <ul class="rec">
+          <li><a href="https://doi.org/10.1371/journal.pcbi.1009330">Ten simple rules for choosing a PhD supervisor</a><span>Jabre et al. (2021)</span></li>
+          <li><a href="https://doi.org/10.1371/journal.pcbi.1003954">Ten simple rules for finishing your PhD</a><span>Marino (2014)</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section id="arte">
   <div class="split">
     <div class="ph"><img loading="lazy" src="assets/img/inicio/contacto.webp" alt=""></div>
@@ -431,7 +490,7 @@ h1 em,h2 em,h3 em{color:inherit!important}
         <img src="assets/logos/iconos/08_icono_original_brote.svg" alt="">
         <p class="big">Laboratorio de Ecología<br><em>Evolutiva Urbana</em></p>
       </div>
-      <div><h5>Sitio</h5><ul><li><a href="#lab">Sobre el Lab</a></li><li><a href="#equipo">Miembros</a></li><li><a href="#investigacion">Proyectos</a></li><li><a href="#publicaciones">Publicaciones</a></li><li><a href="#contacto">Contacto</a></li></ul></div>
+      <div><h5>Sitio</h5><ul><li><a href="#lab">Sobre el Lab</a></li><li><a href="#equipo">Miembros</a></li><li><a href="#investigacion">Proyectos</a></li><li><a href="#publicaciones">Publicaciones</a></li><li><a href="#recursos">Recursos</a></li><li><a href="#contacto">Contacto</a></li></ul></div>
       <div><h5>Comunidad</h5><ul><li><a href="https://www.eesu.mx/">EESU</a></li><li><a href="https://www.ama-yucatan.mx/">AMA Yucatán</a></li><li><a href="https://plantasurbanasyucatan.org/">Catálogo de plantas</a></li><li><a href="https://www.regionalconservation.org/">IRC</a></li><li><a href="https://www.instagram.com/carmona_lab/">Instagram</a></li></ul></div>
       <div><h5>Dónde estamos</h5><ul style="line-height:1.6"><li>Instituto de Ecología, UNAM<br>Unidad Mérida</li><li style="margin-top:8px">Carretera Mérida–Tetiz km 4.5<br>Ucú, Yucatán, C.P. 97357</li></ul></div>
     </div>
