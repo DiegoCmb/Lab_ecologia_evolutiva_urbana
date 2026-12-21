@@ -345,10 +345,10 @@ header .wrap{max-width:1480px}
 /* Ventana de logos bajo el título */
 .hero-side{flex-direction:row!important;align-items:flex-end!important;justify-content:space-between;gap:32px;width:100%}
 .hero-side-tx{display:flex;flex-direction:column;gap:22px;align-items:flex-start}
-.logo-ventana{position:relative;width:300px;height:230px;background:transparent;border:0;flex-shrink:0;margin-right:clamp(0px,6vw,120px)}
+.logo-ventana{position:relative;width:300px;height:230px;background:transparent;border:0;flex-shrink:0;margin-right:clamp(0px,6vw,120px);transform:translateY(-60px)}
 .logo-ventana img{position:absolute;inset:18px;width:calc(100% - 36px);height:calc(100% - 36px);object-fit:contain;opacity:0;transition:opacity .9s;mix-blend-mode:multiply}
 .logo-ventana img.on{opacity:1}
-@media(max-width:700px){.logo-ventana{width:120px;height:110px;margin-right:0}}
+@media(max-width:700px){.logo-ventana{width:120px;height:110px;margin-right:0;transform:none}}
 </style>
 </head>
 <body>
