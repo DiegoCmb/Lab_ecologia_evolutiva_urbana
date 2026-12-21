@@ -312,6 +312,23 @@ footer{background:var(--arena);color:var(--tinta)}
 .para-col .mini-h{display:block;margin-bottom:4px;font-size:10px}
 .para-col ul{list-style:none;font-size:13px;line-height:1.5}
 .para-card .para-link{margin-top:auto}
+/* Páginas de líneas de trabajo */
+#lineas{display:none}
+body.vista-linea #lineas{display:block;min-height:70vh}
+body.vista-linea>section:not(#lineas),body.vista-linea .hero{display:none}
+.linea[hidden]{display:none}
+.volver{display:inline-block;font-size:13px;color:var(--tinta);margin-bottom:18px}
+.linea-head{display:flex;align-items:center;gap:22px;margin-bottom:14px}
+.linea-head h3{font-family:var(--serif);font-weight:400;font-size:clamp(30px,3.4vw,44px);line-height:1.1}
+.linea-head h3 em{color:var(--ruellia)}
+.linea-ic{height:96px;width:auto}
+.linea-intro{font-size:17px;line-height:1.65;max-width:62em;margin-bottom:28px}
+.linea-txt{display:grid;grid-template-columns:1fr 1fr;gap:40px;padding:22px 0 30px;border-top:1px solid var(--concreto-2);margin-bottom:10px}
+.linea-grid.una{grid-template-columns:1fr}
+.linea-otras{margin-top:34px;padding-top:16px;border-top:1px solid var(--concreto-2);font-size:14px}
+.linea-otras .mini-h{display:inline;margin-right:8px}
+.linea-otras a{color:var(--tinta)}
+@media(max-width:900px){.linea-txt{grid-template-columns:1fr;gap:18px}.linea-ic{height:64px}}
 </style>
 </head>
 <body>
@@ -336,7 +353,7 @@ footer{background:var(--arena);color:var(--tinta)}
   </div>
 </header>
 
-<section class="hero">
+<section class="hero" id="inicio">
   <figure class="hero-foto">
     <div class="marco"><img src="assets/img/inicio/ruellia-banqueta.webp" alt="Ruellia nudiflora creciendo en una banqueta"></div>
     <figcaption><i>Ruellia nudiflora</i></figcaption>
@@ -436,9 +453,11 @@ footer{background:var(--arena);color:var(--tinta)}
 
 <section class="section" id="lineas">
   <div class="wrap">
-    <div class="sec-head"><h2>Líneas de trabajo</h2><p></p></div>
     <div class="linea" id="linea-en">
-      <h3>Ecología Evolutiva <em>EN</em> la Ciudad</h3>
+      <a class="volver" href="#inicio">← Volver al inicio</a>
+      <div class="linea-head"><img src="assets/logos/iconos/03_icono_ruderales.svg" alt="" class="linea-ic"><h3>Ecología Evolutiva <em>EN</em> la Ciudad</h3></div>
+      <p class="linea-intro">El motor principal del laboratorio es ciencia básica y está enfocado a evaluar las respuestas ecologicas y evolutivas a la urbanización en plantas de banquetas. Para esto buscamos generar un repertorio de sistemas de estudios que permitan responder preguntas interesantes de ecología evolutiva pero ganando ventajas metodológicas del fuerte contraste ambiental que hay entre el ambiente urbano y los ambientes rurales o naturales.</p>
+      <div class="linea-txt"><div><h4 class="mini-h">Aproximación</h4><p class="pend">Espacio para describir la aproximación (texto pendiente).</p></div><div><h4 class="mini-h">Proyectos</h4><p class="pend">Espacio para describir los proyectos (texto pendiente).</p></div></div>
       <div class="linea-grid">
         <div><h4 class="mini-h">Preguntas</h4><p class="pend">Espacio para describir el tipo de preguntas que tenemos a diferentes niveles (texto pendiente).</p></div>
         <div><h4 class="mini-h">Artículos</h4>
@@ -450,21 +469,29 @@ footer{background:var(--arena);color:var(--tinta)}
           <li><span class="yr">2022</span><a href="https://doi.org/10.1126/science.abk0989">Global urban environmental change drives adaptation in white clover</a><span class="src">Santangelo et al. · <i>Science</i></span></li>
         </ul></div>
       </div>
+      <p class="linea-otras"><span class="mini-h">Otras líneas de trabajo</span> <a href="#linea-de">Ecología DE la Ciudad</a> · <a href="#linea-para">Ecología PARA la Ciudad</a></p>
     </div>
     <div class="linea" id="linea-de">
-      <h3>Ecología <em>DE</em> la Ciudad</h3>
-      <div class="linea-grid">
-        <div></div>
+      <a class="volver" href="#inicio">← Volver al inicio</a>
+      <div class="linea-head"><img src="assets/logos/iconos/09_icono_mapa_ciudad.svg" alt="" class="linea-ic" style="mix-blend-mode:multiply"><h3>Ecología <em>DE</em> la Ciudad</h3></div>
+      <p class="linea-intro">En general el aporte del laboratorio al este paradigma viene de datos generados inspirados por preguntas realizadas a nivel de Ecología Evolutiva EN la Ciudad. Por ejemplo la caracterización de patrones de Calor seco en ambientes urbanos que son responsables de cambios en la respuesta funcional de R. nudiflora (Flores-Reyes et al 2025)</p>
+      <div class="linea-txt"><div><h4 class="mini-h">Aproximación</h4><p class="pend">Espacio para describir la aproximación (texto pendiente).</p></div><div><h4 class="mini-h">Proyectos</h4><p class="pend">Espacio para describir los proyectos (texto pendiente).</p></div></div>
+      <div class="linea-grid una">
         <div><h4 class="mini-h">Artículos</h4>
         <ul class="arts">
           <li><span class="yr">2026</span><a href="https://doi.org/10.18537/est.v015.n030.a05">Contenidos de carbono y nitrógeno en la Ciudad de México: evidencias de la influencia de la estructura social urbana</a><span class="src">Jasso-Flores et al. · <i>ESTOA</i></span></li>
                   <li><span class="yr">2025</span><a href="https://doi.org/10.1007/978-3-031-70867-1_6">Urban Biodiversity Hotspots: Harnessing the Conservation Potential of Yards in Brazilian Tropical Cities</a><span class="src">Angeoletto et al. · <i>Ecology of Tropical Cities, Vol. II</i></span></li>
         </ul></div>
       </div>
+      <p class="linea-otras"><span class="mini-h">Otras líneas de trabajo</span> <a href="#linea-en">Ecología Evolutiva EN la Ciudad</a> · <a href="#linea-para">Ecología PARA la Ciudad</a></p>
     </div>
     <div class="linea" id="linea-para">
-      <h3>Ecología <em>PARA</em> la Ciudad</h3>
+      <a class="volver" href="#inicio">← Volver al inicio</a>
+      <div class="linea-head"><img src="assets/logos/iconos/02_icono_azotea_verde.svg" alt="" class="linea-ic"><h3>Ecología <em>PARA</em> la Ciudad</h3></div>
+      <p class="linea-intro">Gran parte de los aportes a este paradigma viene de trabajar a nivel "EN la Ciudad" que nos ponen en contacto con el ambiente urbano. Ahi surgen preguntas e ideas que conectan con este paradigma, por ejemplo el proyecto de Azoteas Verdes Mínimas, o el impulso de fundar la Delegación Yucatán de la Asociación Mexicana de Arboricultura (AMA), o la próxima instalación de 44 estaciones meterológicas en Mérida.</p>
+      <div class="linea-txt"><div><h4 class="mini-h">Aproximación</h4><p class="pend">Espacio para describir la aproximación (texto pendiente).</p></div><div><h4 class="mini-h">Proyectos</h4><p class="pend">Espacio para describir los proyectos (texto pendiente).</p></div></div>
       <div class="para-grid" id="para-grid"></div>
+      <p class="linea-otras"><span class="mini-h">Otras líneas de trabajo</span> <a href="#linea-en">Ecología Evolutiva EN la Ciudad</a> · <a href="#linea-de">Ecología DE la Ciudad</a></p>
     </div>
   </div>
 </section>
@@ -688,5 +715,19 @@ fetch('noticias.json',{cache:'no-store'}).then(r=>r.json()).then(items=>{
   </div>
 </footer>
 
+<script>
+(function(){
+  var pages=['linea-en','linea-de','linea-para'];
+  function route(){
+    var h=location.hash.slice(1), on=pages.indexOf(h)>=0;
+    document.body.classList.toggle('vista-linea',on);
+    pages.forEach(function(p){document.getElementById(p).hidden=on&&p!==h});
+    if(on){window.scrollTo(0,0)}
+    else if(h){var t=document.getElementById(h); if(t) setTimeout(function(){t.scrollIntoView()},0)}
+    else window.scrollTo(0,0);
+  }
+  window.addEventListener('hashchange',route); route();
+})();
+</script>
 </body>
 </html>
