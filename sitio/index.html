@@ -363,6 +363,25 @@ header.abierto .menu-btn i:nth-child(3){transform:translateY(-5.5px) rotate(-45d
   header.abierto .nav ul li:last-child a{border-bottom:0}
 }
 @media(max-width:420px){.nav .cta{padding:10px 14px;font-size:12.5px}}
+/* Ajustes para celular */
+@media(max-width:700px){
+  body{overflow-x:clip}
+  .wrap{padding:0 20px}
+  .team{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:28px 16px!important}
+  .team-mapa{grid-column:1/-1}
+  .split{grid-template-columns:minmax(0,1fr)}
+  .split .ph{min-height:260px}
+  .split .tx{padding:40px 22px}
+  .split h2{font-size:34px}
+  .split .tx b{word-break:break-word}
+  .pubs .ref{overflow-wrap:anywhere}
+  .pilares{grid-template-columns:1fr}
+  .pilar{border-right:0;border-bottom:1px solid var(--concreto-2);padding:28px 4px}
+  .pilar:last-child{border-bottom:0}
+  #lineas>.wrap{padding:0 10px}
+  .linea{padding:22px 16px}
+  .person p{font-size:13.5px}
+}
 </style>
 </head>
 <body>
