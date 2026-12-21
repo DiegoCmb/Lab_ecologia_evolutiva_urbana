@@ -285,6 +285,29 @@ footer{background:var(--arena);color:var(--tinta)}
 .nav ul a,.lab-logo span,.nav .cta,.lang{white-space:nowrap}
 @media(max-width:1280px){.nav ul{gap:16px;font-size:12.5px}.inst-logo{display:none}}
 @media(max-width:1100px){.nav ul{gap:12px;font-size:12px}.lab-logo span{display:none}}
+/* Líneas de trabajo */
+.mas-link{font-size:13px;color:var(--tinta);margin-top:auto}
+#lineas{background:var(--salvia)}
+.linea{background:var(--tarjeta);padding:36px 40px;margin-bottom:28px}
+.linea>h3{font-family:var(--serif);font-weight:400;font-size:28px;margin-bottom:20px}
+.linea>h3 em{color:var(--ruellia)}
+.linea-grid{display:grid;grid-template-columns:1fr 1.6fr;gap:40px}
+.mini-h{font-size:11px;letter-spacing:.18em;text-transform:uppercase;font-weight:500;color:var(--hoja);margin-bottom:10px}
+.arts{list-style:none;border-top:1px solid var(--concreto-2)}
+.arts li{display:grid;grid-template-columns:52px 1fr;column-gap:12px;padding:10px 0;border-bottom:1px solid var(--concreto-2);font-size:14.5px}
+.arts .yr{grid-row:span 2;color:var(--hoja);font-size:13px}
+.arts a{color:var(--tinta);text-underline-offset:3px}
+.arts .src{font-size:12.5px;color:var(--hoja)}
+.para-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:20px}
+.para-card{border:1px solid var(--salvia-2);padding:20px;display:flex;flex-direction:column;gap:8px;background:#fff}
+.para-logo{height:64px;display:flex;align-items:center}
+.para-logo img{max-height:60px;max-width:160px;object-fit:contain}
+.para-ph{width:44px;height:44px;border-radius:50%;background:var(--salvia)}
+.para-card h4{font-size:15px;font-weight:500;line-height:1.3}
+.para-card p{font-size:13.5px;line-height:1.5}
+.para-card a{font-size:13px;color:var(--tinta);margin-top:auto}
+.tag-dev{align-self:flex-start;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;background:var(--salvia);color:var(--salvia-3);padding:3px 8px;border-radius:999px}
+@media(max-width:900px){.linea{padding:24px 20px}.linea-grid{grid-template-columns:1fr;gap:20px}}
 </style>
 </head>
 <body>
@@ -349,27 +372,25 @@ footer{background:var(--arena);color:var(--tinta)}
         <span class="icon"><img src="../assets/logos/iconos/03_icono_ruderales.svg" alt=""></span>
         <h3>Evolutionary Ecology <em>IN</em> the City</h3>
         <p>The main engine of the lab is basic science, focused on evaluating ecological and evolutionary responses to urbanization in sidewalk plants. To this end, we seek to build a repertoire of study systems that allow us to answer interesting questions in evolutionary ecology while gaining methodological advantages from the strong environmental contrast between urban environments and rural or natural ones.</p>
+        <a class="mas-link" href="#linea-en">Read more →</a>
       </div>
       <div class="pilar">
         <span class="icon"><img src="../assets/logos/iconos/09_icono_mapa_ciudad.svg" alt="" style="mix-blend-mode:multiply"></span>
         <h3>Ecology <em>OF</em> the City</h3>
         <p>In general, the lab’s contribution to this paradigm comes from data generated in response to questions asked at the level of Evolutionary Ecology IN the City. For example, the characterization of dry heat patterns in urban environments that are responsible for changes in the functional response of R. nudiflora (Flores-Reyes et al. 2025).</p>
+        <a class="mas-link" href="#linea-de">Read more →</a>
       </div>
       <div class="pilar">
         <span class="icon"><img src="../assets/logos/iconos/02_icono_azotea_verde.svg" alt=""></span>
         <h3>Ecology <em>FOR</em> the City</h3>
         <p>Much of our contribution to this paradigm comes from working at the "IN the City" level, which puts us in contact with the urban environment. That is where questions and ideas connected to this paradigm arise, for example the Minimal Green Roofs project, the push to found the Yucatán chapter of the Mexican Arboriculture Association (AMA), or the upcoming installation of 44 weather stations in Mérida.</p>
+        <a class="mas-link" href="#linea-para">Read more →</a>
       </div>
       <div class="pilar" id="arte">
         <span class="icon"><img src="../assets/logos/iconos/05_icono_flor_minimalista.svg" alt=""></span>
         <h3>Art</h3>
         <p>We believe an aesthetic vision is essential to encourage more ecologists to turn their attention to the urban ecosystem and become interested in it. Achieving aesthetic changes in the way we appreciate our surroundings can be transformative. To this end, we create visual art social-service projects and engage with projects such as Nativas de la Calle and Grieta Fértil.</p>
       </div>
-    </div>
-    <div class="eesu">
-      <div><span class="label" style="color:var(--hoja)">Promoting Ecology and Evolution in Urban Systems (EESU)</span>
-      <p>In 2023, the Ecology and Evolution in Urban Systems (EESU) thematic section of the Mexican Scientific Society of Ecology was created; I am its coordinator.</p></div>
-      <a class="btn" href="https://www.eesu.mx/">Go to EESU →</a>
     </div>
   </div>
 </section>
@@ -401,10 +422,51 @@ footer{background:var(--arena);color:var(--tinta)}
         <div class="ph"><img loading="lazy" src="../assets/img/arte/arte.webp" alt=""><span class="badge"><img src="../assets/logos/iconos/05_icono_flor_minimalista.svg" alt=""></span></div>
         <div class="bd"><span class="label">Project</span><h3>Art</h3><p class="pend">Description coming soon.</p></div>
       </a>
-      <a class="card" href="#">
+      <a class="card" href="#linea-para">
         <div class="ph"><img loading="lazy" src="../assets/img/investigacion/ecologia-para-la-ciudad.webp" alt=""><span class="badge"><img src="../assets/logos/iconos/02_icono_azotea_verde.svg" alt=""></span></div>
         <div class="bd"><span class="label">Project</span><h3>Ecology FOR the City strategies</h3><p class="pend">Description coming soon.</p></div>
       </a>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="lineas">
+  <div class="wrap">
+    <div class="sec-head"><h2>Research lines</h2><p></p></div>
+    <div class="linea" id="linea-en">
+      <h3>Evolutionary Ecology <em>IN</em> the City</h3>
+      <div class="linea-grid">
+        <div><h4 class="mini-h">Questions</h4><p class="pend">Space to describe the kinds of questions we ask at different levels (text coming soon).</p></div>
+        <div><h4 class="mini-h">Papers</h4>
+        <ul class="arts">
+          <li><span class="yr">2026</span><a href="https://doi.org/10.1111/btp.70242">Urbanization favors parallel evolution of a mixed reproductive system in a herb across tropical cities</a><span class="src">Méndez et al. · <i>Biotropica</i></span></li>
+          <li><span class="yr">2025</span><a href="https://doi.org/10.1007/s11252-025-01717-3">Urbanization shifts stress-response traits in an alien herb across five tropical cities</a><span class="src">Flores-Reyes et al. · <i>Urban Ecosystems</i></span></li>
+          <li><span class="yr">2025</span><a href="https://doi.org/10.1007/978-3-031-48012-6_11">Urban biological evolution in tropical cities</a><span class="src">Carmona et al. · <i>Ecology of Tropical Cities, Vol. I</i></span></li>
+          <li><span class="yr">2025</span><a href="https://doi.org/10.1007/978-3-031-70867-1_6">Urban Biodiversity Hotspots: Harnessing the Conservation Potential of Yards in Brazilian Tropical Cities</a><span class="src">Angeoletto et al. · <i>Ecology of Tropical Cities, Vol. II</i></span></li>
+          <li><span class="yr">2024</span><a href="https://doi.org/10.1111/plb.13588">Making partners in the city: impact of urban soil P enrichment on the partnership between an invasive herb and arbuscular mycorrhizal fungi in a tropical city</a><span class="src">Méndez et al. · <i>Plant Biology</i></span></li>
+          <li><span class="yr">2022</span><a href="https://doi.org/10.1126/science.abk0989">Global urban environmental change drives adaptation in white clover</a><span class="src">Santangelo et al. · <i>Science</i></span></li>
+        </ul></div>
+      </div>
+    </div>
+    <div class="linea" id="linea-de">
+      <h3>Ecology <em>OF</em> the City</h3>
+      <div class="linea-grid">
+        <div></div>
+        <div><h4 class="mini-h">Papers</h4>
+        <ul class="arts">
+          <li><span class="yr">2026</span><a href="https://doi.org/10.18537/est.v015.n030.a05">Contenidos de carbono y nitrógeno en la Ciudad de México: evidencias de la influencia de la estructura social urbana</a><span class="src">Jasso-Flores et al. · <i>ESTOA</i></span></li>
+        </ul></div>
+      </div>
+    </div>
+    <div class="linea" id="linea-para">
+      <h3>Ecology <em>FOR</em> the City</h3>
+      <div class="para-grid">
+        <div class="para-card"><div class="para-logo"><img src="../assets/logos/afiliaciones/catalogo-arboles.png" alt=""></div><h4>Digital catalogue of trees and other plants for urban use in the Yucatán Peninsula</h4><p>First author and technical lead of the catalogue.</p><a href="https://plantasurbanasyucatan.org/">Visit site →</a></div>
+        <div class="para-card"><div class="para-logo"><img src="../assets/logos/afiliaciones/ama-yucatan.png" alt=""></div><h4>Mexican Arboriculture Association – Yucatán Chapter</h4><p>Founding member and Treasurer of AMA-Yucatán.</p><a href="https://www.ama-yucatan.mx/">Visit site →</a></div>
+        <div class="para-card"><div class="para-logo"><span class="para-ph"></span></div><h4>Mérida Municipal Green Infrastructure Plan</h4><p>Member of the Green Infrastructure Technical Committee 2024–2027 and advisor to the Municipal Green Infrastructure Plan.</p><a href="https://www.merida.gob.mx/copladem/content/documents/programas/2024-2027/PMIV_2427.pdf">View the plan (PDF) →</a></div>
+        <div class="para-card"><div class="para-logo"><img src="../assets/logos/iconos/02_icono_azotea_verde.svg" alt=""></div><span class="tag-dev">In development</span><h4>Minimal Green Roofs</h4><p>Minimal green roofs using spontaneous plants.</p></div>
+        <div class="para-card"><div class="para-logo"><span class="para-ph"></span></div><span class="tag-dev">In development</span><h4>Weather stations in Mérida</h4><p>The upcoming installation of 44 weather stations in Mérida.</p></div>
+      </div>
     </div>
   </div>
 </section>
@@ -429,6 +491,7 @@ footer{background:var(--arena);color:var(--tinta)}
         <p>I am currently developing a project in which, based on the characterization of sidewalk plant communities, I seek to evaluate the functional convergences that allow these herbs to colonize this highly urbanized environment.</p>
         <p>I am deeply interested in advancing ecology and evolution in the Global South and in developing nature-based solutions that are accessible in contexts of high social and environmental inequality. I currently coordinate the “Ecology and Evolution in Urban Systems” Thematic Section of the Mexican Scientific Society of Ecology, and I seek to strengthen Latin American networks in this field.</p>
         <ul class="pi-roles">
+          <li>Member of the Green Infrastructure Technical Committee 2024–2027 and advisor to Mérida’s <a href="https://www.merida.gob.mx/copladem/content/documents/programas/2024-2027/PMIV_2427.pdf">Municipal Green Infrastructure Plan</a>.</li>
           <li>Since 2026, member of the Graduate Program in Sustainability Sciences, able to serve on thesis advisory committees.</li>
           <li><img class="afil" src="../assets/logos/afiliaciones/catalogo-arboles.png" alt="Catálogo digital Árboles y otras plantas para uso urbano en la península de Yucatán"><span>First author and technical lead of the <a href="https://plantasurbanasyucatan.org/">Digital catalogue of trees and other plants for urban use in the Yucatán Peninsula</a></span></li>
           <li><img class="afil" src="../assets/logos/afiliaciones/eesu-scme.png" alt="EESU, Sociedad Científica Mexicana de Ecología"><span>Coordinator of the Thematic Section: Ecology and Evolution in Urban Systems (EESU) of the Mexican Scientific Society of Ecology (SCME)</span></li>
@@ -495,6 +558,16 @@ fetch('../noticias.json',{cache:'no-store'}).then(r=>r.json()).then(items=>{
 }).catch(()=>{});
 </script>
 
+<section class="section" id="comunidad" style="padding-top:20px;padding-bottom:20px">
+  <div class="wrap">
+    <div class="eesu">
+      <div><span class="label" style="color:var(--hoja)">Community and networks · Promoting Ecology and Evolution in Urban Systems (EESU)</span>
+      <p>In 2023, the Ecology and Evolution in Urban Systems (EESU) thematic section of the Mexican Scientific Society of Ecology was created; I am its coordinator.</p></div>
+      <a class="btn" href="https://www.eesu.mx/">Go to EESU →</a>
+    </div>
+  </div>
+</section>
+
 <section class="section" id="recursos" style="padding-top:20px">
   <div class="wrap">
     <div class="sec-head">
@@ -504,13 +577,21 @@ fetch('../noticias.json',{cache:'no-store'}).then(r=>r.json()).then(items=>{
     <div class="rec-grid">
       <div class="rec-col">
         <h3>Useful links</h3>
+        <h4>Mérida</h4>
+        <ul class="rec">
+          <li><a href="https://www.merida.gob.mx/copladem/content/documents/programas/2024-2027/PMIV_2427.pdf">Mérida Municipal Green Infrastructure Plan 2024–2027 (PDF)</a></li>
+        </ul>
+        <h4>Yucatán Peninsula</h4>
+        <ul class="rec">
+          <li><a href="https://plantasurbanasyucatan.org/">Digital catalogue of trees and other plants for urban use in the Yucatán Peninsula</a></li>
+          <li><a href="https://www.ama-yucatan.mx/">Mexican Arboriculture Association, Yucatán Chapter</a></li>
+        </ul>
+        <h4>UNAM and scientific societies</h4>
         <ul class="rec">
           <li><a href="http://www.iecologia.unam.mx/">Institute of Ecology, UNAM</a></li>
           <li><a href="https://pcbiol.posgrado.unam.mx/">Graduate Program in Biological Sciences, UNAM</a></li>
           <li><a href="https://www.scme.mx/">Mexican Scientific Society of Ecology (SCME)</a></li>
           <li><a href="https://www.eesu.mx/">Ecology and Evolution in Urban Systems (EESU)</a></li>
-          <li><a href="https://plantasurbanasyucatan.org/">Digital catalogue of trees and other plants for urban use in the Yucatán Peninsula</a></li>
-          <li><a href="https://www.ama-yucatan.mx/">Mexican Arboriculture Association, Yucatán Chapter</a></li>
           <li><a href="https://www.regionalconservation.org/">The Institute for Regional Conservation (IRC)</a></li>
           <li><a href="https://secihti.mx/">SECIHTI</a></li>
         </ul>
